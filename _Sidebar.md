@@ -1,2 +1,2 @@
-[PPM Agile SDK Home](Home.md)
-[Developer Guide](devguide/Agile-SDK-Connector-Developer-Guide.md)
+[PPM Agile SDK Home](https://github.com/HPSoftware/ppm-agileSDK-home/wiki)
+[Developer Guide](https://github.com/HPSoftware/ppm-agileSDK-home/wiki/Agile-SDK-Connector-Developer-Guide)
