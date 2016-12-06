@@ -1,12 +1,11 @@
 - [PPM Agile SDK Home](https://github.com/HPSoftware/ppm-agileSDK-home/wiki)
-- Developer Guide
-  - Introduction
-    - [Overview](https://github.com/HPSoftware/ppm-agileSDK-home/wiki/dg_intro_welcome)
-    - [Getting Started](https://github.com/HPSoftware/ppm-agileSDK-home/wiki/dg_intro_get_started)
-  - How to develop a connector
-    - [Requirements](https://github.com/HPSoftware/ppm-agileSDK-home/wiki/dg_how_to_requirements)
-	- [UI Widgets](https://github.com/HPSoftware/ppm-agileSDK-home/wiki/dg_how_to_ui_widgets) 
-	- [Java Interfaces](https://github.com/HPSoftware/ppm-agileSDK-home/wiki/dg_how_to_interfaces) 
-  - [Labels Translations](https://github.com/HPSoftware/ppm-agileSDK-home/wiki/dg_translations)
-  - [Bundle Packaging](https://github.com/HPSoftware/ppm-agileSDK-home/wiki/dg_bundle_packaging)
+- Introduction
+  - [Overview](https://github.com/HPSoftware/ppm-agileSDK-home/wiki/Overview)
+  - [Getting Started](https://github.com/HPSoftware/ppm-agileSDK-home/wiki/Getting_Started)
+- Connector How-to
+  - [Requirements](https://github.com/HPSoftware/ppm-agileSDK-home/wiki/Connector_Requirements)
+  - [UI Widgets](https://github.com/HPSoftware/ppm-agileSDK-home/wiki/Connector_UI_Widgets) 
+  - [Java Interfaces](https://github.com/HPSoftware/ppm-agileSDK-home/wiki/Connector_Java_Interfaces) 
+- [Labels Translations](https://github.com/HPSoftware/ppm-agileSDK-home/wiki/Translations)
+- [Bundle Packaging](https://github.com/HPSoftware/ppm-agileSDK-home/wiki/Bundle_Packaging)
 	
