@@ -1,24 +1,3 @@
-# PPM Integration Agile SDK Developer Guide
-
-# Welcome to PPM Integration Agile SDK
-
-PPM provides Integration Agile SDK to integrate with some other agile products. Integration Agile SDK is a set of Java interfaces and UI widgets, which define how 3rd-party applicationscan be integrated with Project and Portfolio Management Center (PPM Center).By using these interfaces and widgets, developers can create a connector for a 3rd-party application. This connector conveys the 3rd-party application data to PPM Center through 3rd-party application&#39;s API. PPM provides development rules for connector developers.
-
-This tutorial leads you as developers through the development steps of an integration connector using Integration Agile SDK. No matter what the 3rd-party application is, following the rules, you can create a connector for the application.
-
-# What is PPM Integration Agile SDK
-
-With Integration Agile SDK, PPM Center can be integrated with many other agile management systems by using different connectors. You can create a new connector for an agile tool by implementing the SDK.
-
-Figure 1 Relationship between PPM and Agile Tools
-
-Some highlights:
-
-1. With Integration Agile SDK, PPM Center can be integrated with many agile management systems by using different connectors.
-2. Customize UI to store 3rd-party integration and configuration information is required.
-3. Customize UI is required to store the special information (such as Release or Sprint) of 3rd-party agile tool. PPM needs to set up mapping relationship between PPM work plan task and 3rd-party entity.
-4. Schedule a plan to synchronize external entities into PPM work plan tasks.
-5. Customize UI is required to input query information that will be used when importing daily effort from 3rd-party agile tools to PPM timesheet.
 
 # Get started
 
