@@ -73,7 +73,7 @@
 	}
 
 
-#### 3. Update an existed workspace
+#### 3. Update an existing workspace
 
 *PUT /itg/rest2/integration/workspace*
 

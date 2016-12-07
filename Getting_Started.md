@@ -1,9 +1,9 @@
 # Getting Started
 
 Clone this repository (git clone https://github.com/HPSoftware/ppm-agileSDK-home.git). It contains:
-- [Source code](https://github.com/HPSoftware/ppm-agileSDK-home/Sample_Connector/src) of the Sample connector used for this tutorial
-- [Sample connector bundle packages](https://github.com/HPSoftware/ppm-agileSDK-home/Sample_Connector/dist), to install it on PPM with kDeploy.sh.
-- [Sample connector jar](https://github.com/HPSoftware/ppm-agileSDK-home/Sample_Connector/dist/connector-sample-impl.jar) file, if you prefer to install the connector manually.
+- [Source code](https://github.com/HPSoftware/ppm-agileSDK-home/tree/master/Sample_Connector/src) of the Sample connector used for this tutorial
+- [Sample connector bundle packages](https://github.com/HPSoftware/ppm-agileSDK-home/tree/master/Sample_Connector/dist), to install it on PPM with kDeploy.sh.
+- [Sample connector jar](https://github.com/HPSoftware/ppm-agileSDK-home/tree/master/Sample_Connector/dist/connector-sample-impl.jar) file, if you prefer to install the connector manually.
 
 The advantage of using kDeploy is that it will keep track of what has been deployed on your server, so it is the preferred option for deployments in Production. 
 If you decide to deploy the connector jar file manually, you can [skip the next paragraph](#manually-deploying-the-connector-jar-file).
@@ -24,7 +24,7 @@ After installing the bundle and logging in PPM, the Sample Connector is added to
 _Figure 2: Sample Connector in the "Hybrid Project" tab of the Integration Configurations menu_
 ![Sample Connector ](https://github.com/HPSoftware/ppm-agileSDK-home/wiki/pictures/figure_2_sample_connector.png)
 
-If you have more questions about deploying the bundle package, refer to the **Chapter 4: Introduction to PPM integration Agile SDK** in [**hp\_man\_PPM9.40\_Integrations\_PDF**](https://softwaresupport.hpe.com/group/softwaresupport/search-result/-/facetsearch/document/KM02555393) document. Before the development of a connector, you should have basic knowledge about PPM integration, you can refer to [**hp\_man\_PPM9.40\_Integrations\_PDF**](https://softwaresupport.hpe.com/group/softwaresupport/search-result/-/facetsearch/document/KM02555393)for more information.
+If you want to learn more about existing PPM Integrations, refer to the PPM Integrations guide [**hp\_man\_PPM9.40\_Integrations\_PDF**](https://softwaresupport.hpe.com/group/softwaresupport/search-result/-/facetsearch/document/KM02555393).  If you have more questions about deploying the bundle package, you can check in **Chapter 4: Introduction to PPM integration Agile SDK**.
 
 ## Manually deploying the connector jar file
 To manually an Agile SDK connector on PPM:
