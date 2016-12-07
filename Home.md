@@ -1,9 +1,9 @@
 ## Welcome to the PPM Agile SDK Home wiki!
 
-If you want to build your own connector, go to the Agile SDK Connector Developer Cookbook.
+To build your own connector, check the [Agile SDK Connector Developer Guide](https://github.com/HPSoftware/ppm-agileSDK-home/wiki/Overview) on the wiki.
 
-If you want to download connectors, follow these links:
-- PPM Agile SDK connector for HPE Agile Manager
-- PPM Agile SDK connector for HPE ALM Octane
-- PPM Agile SDK connector for Atlassian Jira
-- PPM Agile SDK connector for Rally / CA Agile Central
+To download connectors, follow these links:
+- [PPM Agile SDK connector for HPE Agile Manager](https://github.com/HPSoftware/ppm-agm-connector)
+- [PPM Agile SDK connector for HPE ALM Octane](https://github.com/HPSoftware/ppm-octane-connector)
+- [PPM Agile SDK connector for Atlassian Jira](https://github.com/HPSoftware/ppm-jira-connector)
+- [PPM Agile SDK connector for Rally / CA Agile Central](https://github.com/HPSoftware/ppm-rally-connector)

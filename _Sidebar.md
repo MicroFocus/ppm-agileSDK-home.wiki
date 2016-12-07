@@ -8,4 +8,5 @@
   - [Java Interfaces](https://github.com/HPSoftware/ppm-agileSDK-home/wiki/Connector_Java_Interfaces) 
 - [Labels Translations](https://github.com/HPSoftware/ppm-agileSDK-home/wiki/Translations)
 - [Bundle Packaging](https://github.com/HPSoftware/ppm-agileSDK-home/wiki/Bundle_Packaging)
+- [REST API](https://github.com/HPSoftware/ppm-agileSDK-home/wiki/REST_API)
 	

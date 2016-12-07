@@ -10,8 +10,8 @@ This tutorial leads you step by step through the development of a connector usin
 
 With Integration Agile SDK, PPM Center can be integrated with many other agile management systems by using different connectors. You can create a new connector for an agile tool by implementing the SDK.
 
-Figure 1 - Relationship between PPM and Agile Tools
-![alt text](https://github.com/HPSoftware/ppm-agileSDK-home/wiki/pictures/figure_1_relationship_between_PPM_and_agile_tools.png "Relationship between PPM and Agile Tools")
+_Figure 1 - Relationship between PPM and Agile Tools_
+![Relationship between PPM and Agile Tools](https://github.com/HPSoftware/ppm-agileSDK-home/wiki/pictures/figure_1_relationship_between_PPM_and_agile_tools.png)
 
 Features highlights:
 
