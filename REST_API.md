@@ -1,5 +1,4 @@
-# RESTFul API Reference
-## PPM Agile SDK
+# Agile SDK REST API Reference
 
 ### Connector
 
@@ -28,9 +27,9 @@
 	        "name": "proxyPort",
 	        "required": false
 	    }],
-	    "targetApplication": "HPE Aglie Manager",
+	    "targetApplication": "HPE Agile Manager",
 	    "targetApplicationIcon": "data:image/png;base64,iVBORw0KGgoAAAAN...",
-	    "targetApplicationVersion": "1.0"
+	    "targetApplicationVersion": "2.0"
 	}, {...}]
 
 -----

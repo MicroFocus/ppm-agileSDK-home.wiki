@@ -95,7 +95,7 @@ public abstract class Field {
 
     @Transient
     @XmlElement(name = "sensitive")
-    /\*\*  If true, field will be encrypted in JSon config \*\*/
+    /**  If true, field will be encrypted in JSon config **/
     public boolean isSensitive() {
         return false;
     }
@@ -167,16 +167,16 @@ new SampleEntityDropdown(SampleConstants.KEY_RELEASE,"RELEASE","block",true){
                 return null;
         }
 
-        /\* Remote Procedures Calls \*/
+        /* Remote Procedures Calls */
 
-         /\* Get available projects, authenticated by valueOfUsername:valueOfPassword \*/
+         /* Get available projects, authenticated by valueOfUsername:valueOfPassword */
         List<Option> options = new ArrayList<Option>(5);
         options.add(new Option("releaseSample 1","Release Sample 922"));
         options.add(new Option("releaseSample 2","Release Sample 932"));
         options.add(new Option("releaseSample 3","Release Sample 940"));
         options.add(new Option("releaseSample 4","Release Sample 941"));
 
-        /\* END-OF-Remote Procedures Calls \*/
+        /* END-OF-Remote Procedures Calls */
 
         return options;
     }

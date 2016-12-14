@@ -433,7 +433,7 @@ public class SampleTimeSheetIntegration implements TimeSheetIntegration {
 
 		@Override
 		public String getExternalData() {
-			/\*\*
+			/**
 			{
 				"serverURL": "https://agilemanager-int.saas.hp.com/",
 				"username": "yong-jian.huang@hp.com",
@@ -445,12 +445,12 @@ public class SampleTimeSheetIntegration implements TimeSheetIntegration {
 				"actualEffort":{"dateFormat":"yyyy-MM-dd","effortList":[...,{"date":"2016-03-16","effort":0},...]},
 				"errorMessage": "Something is wrong"
 			}
-			\*/
+			*/
 
 			JSONObject json = new JSONObject();
 			json.put("serverURL", " ");
 			json.put("username", "tlu@hpe");
-			json.put("password", "\*\*\*\*\*\*\*\*");
+			json.put("password", "********");
 			json.put("domain", "");
 			json.put("project", "");
 			json.put("release", "");
