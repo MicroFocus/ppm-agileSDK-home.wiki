@@ -10,7 +10,7 @@ ppm-941-connector-sample.jar
   + 941
     + connector-sample
       + deploy.info
-      + fs\_war.jar
+      + fs_war.jar
         + custom-page-for-wp-int.jsp
         + WEB-INF
           + lib
@@ -27,7 +27,7 @@ ppm-941-connector-sample.jar
                         + SampleWorkPlanIntegration.class
                         + SampleTimeSheetIntegration.class
                         + SampleIntegrationConnector.properties
-                        + SampleIntegrationConnector\_fr.properties
+                        + SampleIntegrationConnector_fr.properties
 ```
 
 ## How to get a bundle package
@@ -36,17 +36,17 @@ In order to get a successful bundle, you should pay attention to the `services` 
 
 ### Service Loader Descriptor
 
-'com.hp.ppm.integration.IntegrationConnector' (under folder '/deploy/{PPM\_VERSION}/{BUNDLE\_NAME}/fs\_war.jar/WEB-INF/lib/{JAR\_FILE}/META-INF/services')
+`com.hp.ppm.integration.IntegrationConnector` (under folder `/deploy/{PPM_VERSION}/{BUNDLE_NAME}/fs_war.jar/WEB-INF/lib/{JAR_FILE}/META-INF/services`)
 
 It is a duplicate of the file under folder `sample-impl\META-INF\services`. [Service Loader](http://docs.oracle.com/javase/6/docs/api/java/util/ServiceLoader.html) is a simple service-provider loading facility supported by the JDK. PPM integration Agile SDK uses [Service Loader](http://docs.oracle.com/javase/6/docs/api/java/util/ServiceLoader.html) to start your connector code, so you must write the fully qualified class name (including its package) of the class that implements IntegrationConnector as the only line in this file.
 
-In the example above, the file context of `/deploy/940/connector-sample/fs\_war.jar/WEB-INF/lib/ppm-int-connector-sample.jar/META-INF/services/com.hp.ppm.integration.IntegrationConnector` should be:
+In the example above, the file context of `/deploy/940/connector-sample/fs_war.jar/WEB-INF/lib/ppm-int-connector-sample.jar/META-INF/services/com.hp.ppm.integration.IntegrationConnector` should be:
 
 `com.hp.ppm.integration.sample.SampleIntegrationConnector`
 
 ### Deploy.info
 
-Path `/deploy/{PPM\_VERSION}/{BUNDLE\_NAME}/deploy.info`
+Path `/deploy/{PPM_VERSION}/{BUNDLE_NAME}/deploy.info`
 
 This file is the standard PPM Center hotfix bundle descriptor. The following section is the template of the file context.
 
@@ -55,15 +55,15 @@ This file is the standard PPM Center hotfix bundle descriptor. The following sec
 # HPE PPM Integration Connector {CONNECTOR\_DESC}
 # ------------------------------------------------------------
 
-DESCRIPTION="HP PPM Integration Connector {CONNECTOR\_DESC}"
-PHASES="DPL\_FILESYSTEM"
-REQUIRES\_SERVER\_STOPPED=1
-DEPENDS\_ON\_VERSION={PPM\_MAJOR\_VERSION},{PPM\_PATCH\_VERSION}
+DESCRIPTION="HP PPM Integration Connector {CONNECTOR_DESC}"
+PHASES="DPL_FILESYSTEM"
+REQUIRES_SERVER_STOPPED=1
+DEPENDS_ON_VERSION={PPM_MAJOR_VERSION},{PPM_PATCH_VERSION}
 ```
 
 ### Ant Script configuration
 
-The connector bundle fully follows PPM Center hotfix bundle format. **Ant** is recommended to build this bundle. Sample ant configuration file build.xml is attached in the sample code. You could modify property values in build.xml, for example **BUNDLE\_NAME** , **CONNECTOR\_DESC**. Meanwhile, before you run **Ant** command, you should set some environment parameters for command prompt and change some configuration in **env.bat**. Please set ITG\_JROOT with path "<PPM\_HOME>\server\<SERVER\_NAME>\deploy\itg.war\WEB-INF" and set JDK\_LIB\_DIR with JDK7 lib path which contains "rt.jar" and "tools.jar"
+The connector bundle fully follows PPM Center hotfix bundle format. **Ant** is recommended to build this bundle. Sample ant configuration file build.xml is attached in the sample code. You could modify property values in build.xml, for example **BUNDLE\_NAME** , **CONNECTOR\_DESC**. Meanwhile, before you run **Ant** command, you should set some environment parameters for command prompt and change some configuration in **env.bat**. Please set ITG\_JROOT with path `<PPM_HOME>\server\<SERVER_NAME>\deploy\itg.war\WEB-INF` and set JDK\_LIB\_DIR with JDK7 lib path which contains "rt.jar" and "tools.jar"
 
 _Figure 13 - Example for where to put ant configuration file and env.bat_
 ![Sample Connector ](https://github.com/HPSoftware/ppm-agileSDK-home/wiki/pictures/figure_13_where_to_put_configuration_files.png)

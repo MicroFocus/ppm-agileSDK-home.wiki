@@ -27,7 +27,7 @@ _ExternalWorkItemActualEfforts class in `SampleTimeSheetIntegration.java`_
 ```
 public class ExternalWorkItemActualEfforts {
 
-	public static final String JSON\_KEY\_FOR\_ACTUAL\_EFFORT = "actualEffort";
+	public static final String JSON_KEY_FOR_ACTUAL_EFFORT = "actualEffort";
 
 	private static final String dateFormatStr = "yyyy-MM-dd";
 
@@ -142,23 +142,23 @@ public class SampleIntegrationConnector implements IntegrationConnector {
 	@Override
 	public List<Field> getDriverConfigurationFields() {
 		
-		SelectList list = new SelectList(SampleConstants.APP\_CLIENT\_TYPE,"CLIENT\_TYPE","3002",true);
-		list.addLevel(SampleConstants.APP\_CLIENT\_TYPE, "CLIENT\_TYPE");
+		SelectList list = new SelectList(SampleConstants.APP_CLIENT_TYPE,"CLIENT_TYPE","3002",true);
+		list.addLevel(SampleConstants.APP_CLIENT_TYPE, "CLIENT_TYPE");
 		list.addOption(new Option("3000","Manager"));
 		list.addOption(new Option("3001","employee"));
 		list.addOption(new Option("3002","big boss"));
 		
 		return Arrays.asList(new Field[]{
-			new PlainText(SampleConstants.APP\_CLIENT\_ID, "CLIENT\_ID", "","", true),
-			new PasswordText(SampleConstants.APP\_CLIENT\_SECRET, "CLIENT\_SECRET", "", "", true),
+			new PlainText(SampleConstants.APP_CLIENT_ID, "CLIENT_ID", "","", true),
+			new PasswordText(SampleConstants.APP_CLIENT_SECRET, "CLIENT_SECRET", "", "", true),
 			new LineBreaker(),
 			list,
 			new LineBreaker(),
-			new PlainText(SampleConstants.KEY\_BASE\_URL, "BASE\_URL", "https://agilemanager-int.saas.hp.com", "",true),
+			new PlainText(SampleConstants.KEY_BASE_URL, "BASE_URL", "https://agilemanager-int.saas.hp.com", "",true),
 			new LineBreaker(),
-			new PlainText(SampleConstants.KEY\_PROXY\_HOST,"PROXY\_HOST","","",false),
-			new PlainText(SampleConstants.KEY\_PROXY\_PORT,"PROXY\_PORT","","",false),
-			new CheckBox(SampleConstants.KEY\_USE\_GLOBAL\_PROXY,"USE\_GLOBAL\_PROXY","",false),
+			new PlainText(SampleConstants.KEY_PROXY_HOST,"PROXY_HOST","","",false),
+			new PlainText(SampleConstants.KEY_PROXY_PORT,"PROXY_PORT","","",false),
+			new CheckBox(SampleConstants.KEY_USE_GLOBAL_PROXY,"USE_GLOBAL_PROXY","",false),
 			new LineBreaker(),
 		});
 	}
@@ -233,22 +233,22 @@ public class SampleWorkPlanIntegration implements WorkPlanIntegration {
 		try {
 				java.util.Date endd = new SimpleDateFormat("yyyy-MM-dd HH:mm:ss").parse("2009-10-10 00:00:00");
 				return Arrays.asList(new Field[]{
-					new PlainText(SampleConstants.KEY\_USERNAME,"USERNAME","","block",true),
-					new PasswordText(SampleConstants.KEY\_PASSWORD,"PASSWORD","","block",true),
+					new PlainText(SampleConstants.KEY_USERNAME,"USERNAME","","block",true),
+					new PasswordText(SampleConstants.KEY_PASSWORD,"PASSWORD","","block",true),
 					new LineBreaker(),
-					new SampleEntityDropdown(SampleConstants.KEY\_RELEASE,"RELEASE","block",true){ ... },
+					new SampleEntityDropdown(SampleConstants.KEY_RELEASE,"RELEASE","block",true){ ... },
 					new LineBreaker(),
 					new LineBreaker(),
 					new LineHr(),
-					new LableText("", "NEW\_RELEASE\_INFORMATION","block",false),
+					new LableText("", "NEW_RELEASE_INFORMATION","block",false),
 					new LineBreaker(),
-					new CheckBox(SampleConstants.KEY\_CREATE\_RELEASE,"IS\_CREATE\_RELEASE","block",false),
+					new CheckBox(SampleConstants.KEY_CREATE_RELEASE,"IS_CREATE_RELEASE","block",false),
 					new LineBreaker(),
-					new PlainText(SampleConstants.KEY\_NAME,"CREATE\_RELEASE\_NAME","","block",false){ ...},
-					new DatePicker(SampleConstants.KEY\_START\_TIME,"CREATE\_RELEASE\_START\_TIME"
+					new PlainText(SampleConstants.KEY_NAME,"CREATE_RELEASE_NAME","","block",false){ ...},
+					new DatePicker(SampleConstants.KEY_START_TIME,"CREATE_RELEASE_START_TIME"
 						,new SimpleDateFormat(strTemp).format(endd),"block",false),
 					new LineBreaker(),
-					new NumberText(SampleConstants.KEY\_SPRINT\_DURATION,"CREATE\_RELEASE\_SPRINT\_DURATION",
+					new NumberText(SampleConstants.KEY_SPRINT_DURATION,"CREATE_RELEASE_SPRINT_DURATION",
 							"","block",false),
 					{ ... },
 		});
@@ -262,22 +262,22 @@ public class SampleWorkPlanIntegration implements WorkPlanIntegration {
 	@Override
 	public IExternalWorkPlan getExternalWorkPlan(WorkPlanIntegrationContext context,ValueSet values) {
 		SampleTaskData smpData=new SampleTaskData();
-		Date start\_date=new Date(116,9,01);
-		Date end\_date=new Date(116,9,06);
-		smpData.AddDataToFieldDict("start-date",start\_date.toString());
-		smpData.AddDataToFieldDict("end-date",end\_date.toString());
+		Date start_date=new Date(116,9,01);
+		Date end_date=new Date(116,9,06);
+		smpData.AddDataToFieldDict("start-date",start_date.toString());
+		smpData.AddDataToFieldDict("end-date",end_date.toString());
 		smpData.AddDataToFieldDict("name","Sample Task " + 3001);
 		smpData.AddDataToFieldDict("id","3001");
 		smpData.AddDataToFieldDict("owner-role","Dev");
 		smpData.AddDataToFieldDict("owner-id","600127");
-		TaskStatus statue=TaskStatus.IN\_PLANNING;
+		TaskStatus statue=TaskStatus.IN_PLANNING;
 		final SampleIExternalTask workPlan=new SampleIExternalTask(smpData,statue);
 		SampleTaskData smpData2=new SampleTaskData();
-		TaskStatus statue2=TaskStatus.IN\_PLANNING;
-		Date start\_date2=new Date(116,10,01);
-		Date end\_date2=new Date(116,10,06);
-		smpData2.AddDataToFieldDict("start-date",start\_date2.toString());
-		smpData2.AddDataToFieldDict("end-date",end\_date2.toString());
+		TaskStatus statue2=TaskStatus.IN_PLANNING;
+		Date start_date2=new Date(116,10,01);
+		Date end_date2=new Date(116,10,06);
+		smpData2.AddDataToFieldDict("start-date",start_date2.toString());
+		smpData2.AddDataToFieldDict("end-date",end_date2.toString());
 		smpData2.AddDataToFieldDict("name","Sample Task " + 3001);
 		smpData2.AddDataToFieldDict("id","3001");
 		smpData2.AddDataToFieldDict("owner-role","Dev");
@@ -321,8 +321,8 @@ _The following two lines can be inserted into custom jsp page to retrieve run-ti
 ```
 <%@ include file="/integrationcenter/sdk/include-workplan-integration.jsp" %>
 <%
-    ValueSet values = (ValueSet) request.getAttribute(JspConstants.WORKPLAN\_INTEGRATION\_VALUE\_SET);
-    WorkPlanIntegrationContext context = (WorkPlanIntegrationContext) request.getAttribute(JspConstants.WORKPLAN\_INTEGRATION\_CONTEXT);
+    ValueSet values = (ValueSet) request.getAttribute(JspConstants.WORKPLAN_INTEGRATION_VALUE_SET);
+    WorkPlanIntegrationContext context = (WorkPlanIntegrationContext) request.getAttribute(JspConstants.WORKPLAN_INTEGRATION_CONTEXT);
 %>
 ```
 
@@ -382,8 +382,8 @@ public class SampleTimeSheetIntegration implements TimeSheetIntegration {
 	@Override
 	public List<Field> getMappingConfigurationFields(WorkPlanIntegrationContext context,ValueSet values) {
 		return Arrays.asList(new Field[]{
-		new PlainText(SampleConstants.KEY\_USERNAME,"USERNAME","admin",true),
-		new PasswordText(SampleConstants.KEY\_PASSWORD,"PASSWORD","admin",true)});
+		new PlainText(SampleConstants.KEY_USERNAME,"USERNAME","admin",true),
+		new PasswordText(SampleConstants.KEY_PASSWORD,"PASSWORD","admin",true)});
 	}
 
 	private static final DateFormat dateFormat = new SimpleDateFormat("yyyy-MM-dd");
@@ -438,7 +438,7 @@ public class SampleTimeSheetIntegration implements TimeSheetIntegration {
 				"serverURL": "https://agilemanager-int.saas.hp.com/",
 				"username": "yong-jian.huang@hp.com",
 				"password": "1qaz2wsx@HP.com",
-				"domain": "saas\_qin\_zhou\_hp\_com",
+				"domain": "saas_qin_zhou_hp_com",
 				"project": "integrationproject",
 				"release": "ALF - Release Beta",
 				"effort": 12,
@@ -468,10 +468,10 @@ public class SampleTimeSheetIntegration implements TimeSheetIntegration {
 				actual.getEffortList().put(ExternalWorkItemActualEfforts.dateFormat.format(calendar.getTime()), (double)totalEffort/(double)numOfWorkDays);
 
 				// move to next day
-				calendar.add(Calendar.DAY\_OF\_MONTH, 1);
+				calendar.add(Calendar.DAY_OF_MONTH, 1);
 			}
 
-			json.put(ExternalWorkItemActualEfforts.JSON\_KEY\_FOR\_ACTUAL\_EFFORT, actual.toJson());
+			json.put(ExternalWorkItemActualEfforts.JSON_KEY_FOR_ACTUAL_EFFORT, actual.toJson());
 			return json.toString();
 		}
 
@@ -488,7 +488,7 @@ public class SampleTimeSheetIntegration implements TimeSheetIntegration {
 			end.setTime(endDate);
 
 			//move to last millsecond
-			end.set(Calendar.HOUR\_OF\_DAY,23);
+			end.set(Calendar.HOUR_OF_DAY,23);
 			end.set(Calendar.MINUTE,59);
 			end.set(Calendar.SECOND,59);
 			end.set(Calendar.MILLISECOND,999);
@@ -500,7 +500,7 @@ public class SampleTimeSheetIntegration implements TimeSheetIntegration {
 
 			while (dayDiff.before(end)) {
 				diffNumber ++;
-				dayDiff.add(Calendar.DAY\_OF\_MONTH, 1);
+				dayDiff.add(Calendar.DAY_OF_MONTH, 1);
 			}
 
 			return diffNumber;

@@ -119,11 +119,11 @@ _Consider the following code snippet about the `PlainText` UI Widget in `SampleW
 The code snippet mainly shows how styleDependencies and FieldAppearance work.
 
 ```
-new PlainText(SampleConstants.KEY\_NAME,"CREATE\_RELEASE\_NAME","","block",false)
+new PlainText(SampleConstants.KEY_NAME,"CREATE_RELEASE_NAME","","block",false)
 {
     @Override
     public List<String> getStyleDependencies() {
-        return Arrays.asList(new String[]{SampleConstants.KEY\_CREATE\_RELEASE});
+        return Arrays.asList(new String[]{SampleConstants.KEY_CREATE_RELEASE});
     }
 
     @Override
@@ -138,12 +138,12 @@ _Figure 6 - Style Dependencies_
 
 
 The code in the Sample connector works as follows:
-First, the code overrides the method `getStyleDependencies()` and defines a checkbox field called "IS\_CREATE\_RELEASE" field which other fields (in the green frame) style depends on. 
+First, the code overrides the method `getStyleDependencies()` and defines a checkbox field called `IS_CREATE_RELEASE` field which other fields (in the green frame) style depends on. 
 Meanwhile, the class `FieldAppearance` is provided in the `getFieldAppearance()` method. 
 - The first parameter of 'FieldAppearance' is the DIV classes that can be added to this field. 
 - The second parameter represents DIV classes that can be removed from this field. 
 `FieldAppearance` supports multiple classes separated with commas. Pay attention to the fact that PPM only supports DIV class &#39;.required&#39; and &#39;.disable&#39; for now. 
-You can use your own customized class by adding them to common.css locatged in directory `{PPM\_HOME}\deploy\itg.war\integrationcenter\css`.
+You can use your own customized class by adding them to common.css locatged in directory `{PPM_HOME}\deploy\itg.war\integrationcenter\css`.
 
 ##### Example of implementing `DynamicalDropdown`
 
@@ -152,18 +152,18 @@ DynamicalDropdown defines drop-down list on pages, whose options can be fetched 
 _Consider the following code snippet about the SampleEntityDropdown in SampleWorkPlanIntegration.java_
 
 ```
-new SampleEntityDropdown(SampleConstants.KEY\_RELEASE,"RELEASE","block",true){
+new SampleEntityDropdown(SampleConstants.KEY_RELEASE,"RELEASE","block",true){
 
     ......
 
     @Override
     public List<String> getDependencies(){
-        return Arrays.asList(new String[]{SampleConstants.KEY\_USERNAME, SampleConstants.KEY\_PASSWORD});
+        return Arrays.asList(new String[]{SampleConstants.KEY_USERNAME, SampleConstants.KEY_PASSWORD});
     }
 
     public List<DynamicalDropdown.Option> getDynamicalOptions(ValueSet values) {
-        if(!values.isAllSet(SampleConstants.KEY\_USERNAME) ||
-                !values.isAllSet(SampleConstants.KEY\_PASSWORD)){
+        if(!values.isAllSet(SampleConstants.KEY_USERNAME) ||
+                !values.isAllSet(SampleConstants.KEY_PASSWORD)){
                 return null;
         }
 
