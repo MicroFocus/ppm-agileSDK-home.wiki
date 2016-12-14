@@ -131,7 +131,7 @@ The code snippet mainly shows how styleDependencies and FieldAppearance work.
 }
 ```
 
-Figure 6 - Style Dependencies
+_Figure 6 - Style Dependencies_
 ![Style Dependencies](https://github.com/HPSoftware/ppm-agileSDK-home/wiki/pictures/figure_6_style_dependencies.png)
 
 
@@ -140,7 +140,7 @@ First, the code overrides the method `getStyleDependencies()` and defines a chec
 Meanwhile, the class `FieldAppearance` is provided in the `getFieldAppearance()` method. 
 - The first parameter of 'FieldAppearance' is the DIV classes that can be added to this field. 
 - The second parameter represents DIV classes that can be removed from this field. 
-'FieldAppearance` supports multiple classes separated with commas. Pay attention to the fact that PPM only supports DIV class &#39;.required&#39; and &#39;.disable&#39; for now. 
+`FieldAppearance` supports multiple classes separated with commas. Pay attention to the fact that PPM only supports DIV class &#39;.required&#39; and &#39;.disable&#39; for now. 
 You can use your own customized class by adding them to common.css locatged in directory `{PPM\_HOME}\deploy\itg.war\integrationcenter\css`.
 
 ##### Example of implementing `DynamicalDropdown`
@@ -180,4 +180,6 @@ _Consider the following code snippet about the SampleEntityDropdown in SampleWor
 }
 ```
 
-Figure 8 Data Dependencies
+_Figure 7 - Data Dependencies_
+![Data Dependencies](https://github.com/HPSoftware/ppm-agileSDK-home/wiki/pictures/figure_7_data_dependencies.png)
+
