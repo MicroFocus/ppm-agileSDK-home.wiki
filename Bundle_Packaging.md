@@ -6,28 +6,27 @@ This is a typical example of package structure of a connector bundle.
 
 ```
 ppm-941-connector-sample.jar
-+ deploy 
-  + 941
-    + connector-sample
-      + deploy.info
-      + fs_war.jar
-        + custom-page-for-wp-int.jsp
-        + WEB-INF
-          + lib
-            + ppm-int-connector-sample.jar
-              + META-INF
-              � + services
-              �   + com.hp.ppm.integration.IntegrationConnector
-              + com
-                + hp
-                  + ppm
-                    + integration
-                      + sample
-                        + SampleIntegrationConnector.class
-                        + SampleWorkPlanIntegration.class
-                        + SampleTimeSheetIntegration.class
-                        + SampleIntegrationConnector.properties
-                        + SampleIntegrationConnector_fr.properties
+└ deploy 
+  └ 941
+    └ connector-sample
+      ├ deploy.info
+      └ fs_war.jar
+        ├ custom-page-for-wp-int.jsp
+        └ WEB-INF
+          └+ lib
+            └ ppm-int-connector-sample.jar
+              ├ META-INF
+              | └ services
+              |   └ com.hp.ppm.integration.IntegrationConnector
+              └ com
+                └ hp
+                  └ ppm
+                    └ integration
+                      └ SampleIntegrationConnector.class
+                        ├ SampleWorkPlanIntegration.class
+                        ├ SampleTimeSheetIntegration.class
+                        ├ SampleIntegrationConnector.properties
+                        └ SampleIntegrationConnector_fr.properties
 ```
 
 ## How to get a bundle package
