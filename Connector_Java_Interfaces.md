@@ -12,18 +12,12 @@ Table 2 Data interfaces
 
 | Data interface | Description |
 | --- | --- |
-| `ItaskActual` |
-- `ItaskActual` is a data interface to represent Task Actuals in PPM
-- It will be used as returned result in method `getActuals()` in another data interface `IExternalTask`.
- |
-| `IExternalTask` |
-- `IExternalTask` is a data interface to represent a Task in PPM.
-- It will be used as returned result in method `getRootTasks()` in another data interface `IExternalWorkPlan`.
- |
-| `IExternalWorkPlan` |
-- `IExternalWorkPlan` is a data interface to represent WorkPlan in PPM.
-- It will be used as returned result in method `getExternalWorkPlan(WorkPlanIntegrationContext context, ValueSet values)``  in integration interface `WorkPlanIntegration`.
- |
+| `ItaskActual` | - `ItaskActual` is a data interface to represent Task Actuals in PPM
+- It will be used as returned result in method `getActuals()` in another data interface `IExternalTask`. |
+| `IExternalTask` | - `IExternalTask` is a data interface to represent a Task in PPM.
+- It will be used as returned result in method `getRootTasks()` in another data interface `IExternalWorkPlan`. |
+| `IExternalWorkPlan` | - `IExternalWorkPlan` is a data interface to represent WorkPlan in PPM.
+- It will be used as returned result in method `getExternalWorkPlan(WorkPlanIntegrationContext context, ValueSet values)``  in integration interface `WorkPlanIntegration`. |
 | `ExternalWorkItemActualEfforts` | See more details in `ExternalWorkItemActualEfforts`. |
 
   
@@ -33,7 +27,8 @@ Table 2 Data interfaces
 
 _ExternalWorkItemActualEfforts class in `SampleTimeSheetIntegration.java`_
 
-```public class ExternalWorkItemActualEfforts {
+```
+public class ExternalWorkItemActualEfforts {
 
 	public static final String JSON\_KEY\_FOR\_ACTUAL\_EFFORT = &quot;actualEffort&quot;;
 
@@ -99,7 +94,8 @@ The main class of the integration bundle must implement integration interface `c
 
 _File: `IntegrationConnector.java`_
 
-```public interface IntegrationConnector {
+```
+public interface IntegrationConnector {
 
   String getTargetApplication();
   String getTargetApplicationVersion();
@@ -107,7 +103,8 @@ _File: `IntegrationConnector.java`_
   List&lt;Field&gt; getDriverConfigurationFields();
   List&lt;FunctionIntegration&gt; getIntegrations();
   IntegrationConnectorInstance getBuildinInstance();
-}```
+}
+```
 
 - `getTargetApplication()` &amp; `getTargetApplicationVersion()`
 The two methods define the name and version of the external application. The name followed by the version number is the text identifier of this bundle.
@@ -127,7 +124,8 @@ Integration points are defined as sub-interfaces of the tagging Interface `com.h
 
 _File: SampleIntegrationConnector.java_
 
-```public class SampleIntegrationConnector implements IntegrationConnector {
+```
+public class SampleIntegrationConnector implements IntegrationConnector {
 
 	@Override
 	public String getTargetApplication() {
@@ -182,6 +180,7 @@ _File: SampleIntegrationConnector.java_
 			return null;
 	}
 }
+```
 
 All the fields&#39; values may be shown on a page, as shown in the following picture (in page of [web-root\integrationcenter\index.jsp on tab of Hybrid Project]).
 
@@ -197,13 +196,15 @@ The interface `com.hp.ppm.intergration.pm.WorkPlanIntegration` provides extensio
 
 _File: `WorkPlanIntegration.java`_
 
-```public interface WorkPlanIntegration extends FunctionIntegration {
+```
+public interface WorkPlanIntegration extends FunctionIntegration {
     List&lt;Field&gt; getMappingConfigurationFields(WorkPlanIntegrationContext context, ValueSet values);
     boolean linkTaskWithExternal(WorkPlanIntegrationContext context, ValueSet values);
     boolean unlinkTaskWithExternal(WorkPlanIntegrationContext context, ValueSet values);
     IExternalWorkPlan getExternalWorkPlan(WorkPlanIntegrationContext context, ValueSet values);
     String getCustomDetailPage();
-}```
+}
+```
 
 - `getMappingConfigurationFields()`
 This method defines the user-input fields for task mapping page. (See the [UI Widgets section](https://github.com/HPSoftware/ppm-agileSDK-home/wiki/Connector_UI_Widgets)). All the fields will show on Figure 9 (for example username, password and so on).
@@ -224,7 +225,8 @@ This method defines the URL of customized page, which will be displayed in the &
 
 _File: `SampleWorkPlanIntegration.java`_
 
-```public class SampleWorkPlanIntegration implements WorkPlanIntegration {
+```
+public class SampleWorkPlanIntegration implements WorkPlanIntegration {
 
 	......
 
@@ -304,7 +306,8 @@ _File: `SampleWorkPlanIntegration.java`_
 	public String getCustomDetailPage() {
 		return null;
 	}
-}```
+}
+```
 
 _Figure 9 - Sample code (`getMappingConfigurationFields()`) is called in project task mapping page_
 ![Sample code in project task mapping page](https://github.com/HPSoftware/ppm-agileSDK-home/wiki/pictures/figure_9_sample_code_in_work_plan_mapping_page.png)
@@ -318,11 +321,13 @@ _Figure 10 - Sample code (`getCustomDetailPage()`) is called in this page_
 
 _The following two lines can be inserted into custom jsp page to retrieve run-time context and parameters._
 
-```&lt;%@ include file=&quot;/integrationcenter/sdk/include-workplan-integration.jsp&quot; %&gt;
+```
+&lt;%@ include file=&quot;/integrationcenter/sdk/include-workplan-integration.jsp&quot; %&gt;
 &lt;%
     ValueSet values = (ValueSet) request.getAttribute(JspConstants.WORKPLAN\_INTEGRATION\_VALUE\_SET);
     WorkPlanIntegrationContext context = (WorkPlanIntegrationContext) request.getAttribute(JspConstants.WORKPLAN\_INTEGRATION\_CONTEXT);
-%&gt;```
+%&gt;
+```
 
 _Figure 11 - Sample code (`getExternalWorkPlan()`) is called in background_
 ![Sample code to retrieve tasks from external application](https://github.com/HPSoftware/ppm-agileSDK-home/wiki/pictures/figure_11_getExternalWorkplan_called_in_background.png)
@@ -336,9 +341,11 @@ The interface `com.hp.ppm.intergration.pm.WorkPlanIntegration2` provides improve
 
 _File: `WorkPlanIntegration2.java`_
 
-```public interface WorkPlanIntegration2 extends WorkPlanIntegration {
+```
+public interface WorkPlanIntegration2 extends WorkPlanIntegration {
 	WorkplanMapping linkTaskWithExternal(WorkPlanIntegrationContext context, WorkplanMapping workplanMapping, ValueSet values);
-}```
+}
+```
 
 - `linkTaskWithExternal()`
 It is a callback method invoked when the mapping relationships between PPM Center tasks and the external application are established. It will be run when the Submit button is clicked. `configJson` and `configDisplayJson` in the returned `WorkplanMapping`  object are used to reset the input parameter&#39;s `configJson` and `configDisplayJson`.
@@ -352,10 +359,12 @@ Interface `com.hp.ppm.intergration.pm.TimeSheetIntegration` provides extension o
 
 _File: `TimeSheetIntegration.java`_
 
-```public interface TimeSheetIntegration extends FunctionIntegration {
+```
+public interface TimeSheetIntegration extends FunctionIntegration {
         List&lt;Field&gt; getMappingConfigurationFields(ValueSet values);
         List&lt;IExternalWorkItem&gt; getExternalWorkItems(TimeSheetIntegrationContext context, ValueSet values);
-}```
+}
+```
 
 -  `getMappingConfigurationFields()`
 It is a method that defines the user-input fields for task mapping page. (See UI Widgets section).
@@ -368,9 +377,10 @@ In this method, you can define your own logic to get `IExternalWorkItem` that wi
 
 _File: `SampleTimeSheetIntegration.java`_
 
-```public class SampleTimeSheetIntegration implements TimeSheetIntegration {
+```
+public class SampleTimeSheetIntegration implements TimeSheetIntegration {
 
-......
+	......
 
 	@Override
 	public List&lt;Field&gt; getMappingConfigurationFields(WorkPlanIntegrationContext context,ValueSet values) {
@@ -500,6 +510,7 @@ _File: `SampleTimeSheetIntegration.java`_
 		}
 	}
 }
+```
 
 _Figure 12 - Sample code (`getExternalWorkItemsByTasks()`) is called in this Timesheet page_
 ![Sample code to retrieve external work items in timesheets](https://github.com/HPSoftware/ppm-agileSDK-home/wiki/pictures/figure_12_getExternalWorkItems_called_timesheet_page.png)

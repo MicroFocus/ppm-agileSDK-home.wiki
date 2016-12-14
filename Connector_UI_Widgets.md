@@ -118,7 +118,8 @@ public abstract class Field {
 _Consider the following code snippet about the `PlainText` UI Widget in `SampleWorkPlanIntegration.java`._ 
 The code snippet mainly shows how styleDependencies and FieldAppearance work.
 
-```new PlainText(SampleConstants.KEY\_NAME,&quot;CREATE\_RELEASE\_NAME&quot;,&quot;&quot;,&quot;block&quot;,false)
+```
+new PlainText(SampleConstants.KEY\_NAME,&quot;CREATE\_RELEASE\_NAME&quot;,&quot;&quot;,&quot;block&quot;,false)
 {
     @Override
     public List&lt;String&gt; getStyleDependencies() {
@@ -150,7 +151,8 @@ DynamicalDropdown defines drop-down list on pages, whose options can be fetched 
 
 _Consider the following code snippet about the SampleEntityDropdown in SampleWorkPlanIntegration.java_
 
-```new SampleEntityDropdown(SampleConstants.KEY\_RELEASE,&quot;RELEASE&quot;,&quot;block&quot;,true){
+```
+new SampleEntityDropdown(SampleConstants.KEY\_RELEASE,&quot;RELEASE&quot;,&quot;block&quot;,true){
 
     ......
 

@@ -6,7 +6,7 @@ This is a typical example of package structure of a connector bundle.
 
 ```
 ppm-941-connector-sample.jar
-+ deploy
++ deploy 
   + 941
     + connector-sample
       + deploy.info
@@ -69,4 +69,5 @@ _Figure 13 - Example for where to put ant configuration file and env.bat_
 ![Sample Connector ](https://github.com/HPSoftware/ppm-agileSDK-home/wiki/pictures/figure_13_where_to_put_configuration_files.png)
 
 When you package the connector bundle, make sure the following files are correctly updated: Env, Env.bat, Build.xml, Build-connector.xml, Build-properties, Webcontent, META-INF-service, deploy.info.tpl. 
+
 You can execute **env**  first, then execute **ant** under your project folder which contain your **env.bat** and **build.xml** in a command window. This will build a JAR bundle, for example `**ppm-941-Connector-SAMPLE.jar**`.
