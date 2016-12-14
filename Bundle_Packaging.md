@@ -55,15 +55,15 @@ This file is the standard PPM Center hotfix bundle descriptor. The following sec
 # HPE PPM Integration Connector {CONNECTOR\_DESC}
 # ------------------------------------------------------------
 
-DESCRIPTION=&quot;HP PPM Integration Connector {CONNECTOR\_DESC}&quot;
-PHASES=&quot;DPL\_FILESYSTEM&quot;
+DESCRIPTION="HP PPM Integration Connector {CONNECTOR\_DESC}"
+PHASES="DPL\_FILESYSTEM"
 REQUIRES\_SERVER\_STOPPED=1
 DEPENDS\_ON\_VERSION={PPM\_MAJOR\_VERSION},{PPM\_PATCH\_VERSION}
 ```
 
 ### Ant Script configuration
 
-The connector bundle fully follows PPM Center hotfix bundle format. **Ant** is recommended to build this bundle. Sample ant configuration file build.xml is attached in the sample code. You could modify property values in build.xml, for example **BUNDLE\_NAME** , **CONNECTOR\_DESC**. Meanwhile, before you run **Ant** command, you should set some environment parameters for command prompt and change some configuration in **env.bat**. Please set ITG\_JROOT with path &quot;&lt;PPM\_HOME&gt;\server\&lt;SERVER\_NAME&gt;\deploy\itg.war\WEB-INF&quot; and set JDK\_LIB\_DIR with JDK7 lib path which contains &quot;rt.jar&quot; and &quot;tools.jar&quot;
+The connector bundle fully follows PPM Center hotfix bundle format. **Ant** is recommended to build this bundle. Sample ant configuration file build.xml is attached in the sample code. You could modify property values in build.xml, for example **BUNDLE\_NAME** , **CONNECTOR\_DESC**. Meanwhile, before you run **Ant** command, you should set some environment parameters for command prompt and change some configuration in **env.bat**. Please set ITG\_JROOT with path "<PPM\_HOME>\server\<SERVER\_NAME>\deploy\itg.war\WEB-INF" and set JDK\_LIB\_DIR with JDK7 lib path which contains "rt.jar" and "tools.jar"
 
 _Figure 13 - Example for where to put ant configuration file and env.bat_
 ![Sample Connector ](https://github.com/HPSoftware/ppm-agileSDK-home/wiki/pictures/figure_13_where_to_put_configuration_files.png)

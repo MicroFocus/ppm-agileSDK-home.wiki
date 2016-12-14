@@ -11,15 +11,15 @@ If you decide to deploy the connector jar file manually, you can [skip the next 
 ## Deploying the connector bundle package
 If you want to deploy the bundle package with kDeploy.sh, following these steps:
 
-1. Copy ppm-940-Connector-SAMPLE.jar file (or whatever other version of PPM you're using) to the &lt;PPM\_Home&gt; directory.
+1. Copy ppm-940-Connector-SAMPLE.jar file (or whatever other version of PPM you're using) to the <PPM\_Home> directory.
 2. Stop PPM server
-3. Deploy the bundle by running the following commands from the &lt;PPM\_Home&gt;/bin directory:
+3. Deploy the bundle by running the following commands from the <PPM\_Home>/bin directory:
 sh kDeploy.sh –i Connector-SAMPLE
 4. Start PPM server
 
 When the installation completes successfully, the following message is displayed: Deployment Connector-SAMPLE has been successfully installed.
 
-After installing the bundle and logging in PPM, the Sample Connector is added to the Hybrid Project tab on Integration Configurations page (under Open &gt; Administration &gt; Integrations menu).
+After installing the bundle and logging in PPM, the Sample Connector is added to the Hybrid Project tab on Integration Configurations page (under Open > Administration > Integrations menu).
 
 _Figure 2: Sample Connector in the "Hybrid Project" tab of the Integration Configurations menu_
 ![Sample Connector ](https://github.com/HPSoftware/ppm-agileSDK-home/wiki/pictures/figure_2_sample_connector.png)
@@ -29,6 +29,6 @@ If you want to learn more about existing PPM Integrations, refer to the PPM Inte
 ## Manually deploying the connector jar file
 To manually an Agile SDK connector on PPM:
 - stop PPM
-- copy the connector jar file to &lt;SERVER\_HOME&gt;/deploy/itg.war/WEB-INF/lib. You may need to copy some extra third party library jars too if the connector requires some, though this should be avoided whenever possible to minimize the risk of jars conflicts in future PPM versions.
-- copy any web content to &lt;SERVER\_HOME&gt;/deploy/itg.war (there are no web content for the Sample connector)
+- copy the connector jar file to <SERVER\_HOME>/deploy/itg.war/WEB-INF/lib. You may need to copy some extra third party library jars too if the connector requires some, though this should be avoided whenever possible to minimize the risk of jars conflicts in future PPM versions.
+- copy any web content to <SERVER\_HOME>/deploy/itg.war (there are no web content for the Sample connector)
 - restart PPM

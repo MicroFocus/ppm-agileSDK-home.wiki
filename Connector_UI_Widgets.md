@@ -46,7 +46,7 @@ Since all the **UIFs** are a collection of sub-classes inherited from `com.hp.pp
 Base class - `Field.java`
 
 ```@XmlRootElement
-@XmlType(name = &quot;Field&quot;)
+@XmlType(name = "Field")
 public abstract class Field {
 
     private final String name;
@@ -56,7 +56,7 @@ public abstract class Field {
     private final String display;
 
     Field() {
-        this(&quot;&quot;, &quot;&quot;, &quot;&quot;, &quot;&quot;, false);
+        this("", "", "", "", false);
     }
 
     Field(String name, String labelKey, String defaultValue, String display, boolean isRequired) {
@@ -68,25 +68,25 @@ public abstract class Field {
     }
                  ............
 
-    @XmlElement(name = &quot;required&quot;)
+    @XmlElement(name = "required")
     public boolean isRequired() {
         return this.isRequired;
     }
 
     @Transient
-    @XmlElement(name = &quot;dependencies&quot;)
-    public List&lt;String&gt; getDependencies() {
+    @XmlElement(name = "dependencies")
+    public List<String> getDependencies() {
         return null;
     }
 
     @Transient
-    @XmlElement(name = &quot;styleDependencies&quot;)
-    public List&lt;String&gt; getStyleDependencies() {
+    @XmlElement(name = "styleDependencies")
+    public List<String> getStyleDependencies() {
         return null;
     }
 
     @Transient
-    @XmlElement(name = &quot;FieldAppearance&quot;)
+    @XmlElement(name = "FieldAppearance")
     public FieldAppearance getFieldAppearance(ValueSet valueSet){
         return null;
     }
@@ -94,7 +94,7 @@ public abstract class Field {
                  ............
 
     @Transient
-    @XmlElement(name = &quot;sensitive&quot;)
+    @XmlElement(name = "sensitive")
     /\*\*  If true, field will be encrypted in JSon config \*\*/
     public boolean isSensitive() {
         return false;
@@ -119,10 +119,10 @@ _Consider the following code snippet about the `PlainText` UI Widget in `SampleW
 The code snippet mainly shows how styleDependencies and FieldAppearance work.
 
 ```
-new PlainText(SampleConstants.KEY\_NAME,&quot;CREATE\_RELEASE\_NAME&quot;,&quot;&quot;,&quot;block&quot;,false)
+new PlainText(SampleConstants.KEY\_NAME,"CREATE\_RELEASE\_NAME","","block",false)
 {
     @Override
-    public List&lt;String&gt; getStyleDependencies() {
+    public List<String> getStyleDependencies() {
         return Arrays.asList(new String[]{SampleConstants.KEY\_CREATE\_RELEASE});
     }
 
@@ -138,7 +138,7 @@ _Figure 6 - Style Dependencies_
 
 
 The code in the Sample connector works as follows:
-First, the code overrides the method `getStyleDependencies()` and defines a checkbox field called &quot;IS\_CREATE\_RELEASE&quot; field which other fields (in the green frame) style depends on. 
+First, the code overrides the method `getStyleDependencies()` and defines a checkbox field called "IS\_CREATE\_RELEASE" field which other fields (in the green frame) style depends on. 
 Meanwhile, the class `FieldAppearance` is provided in the `getFieldAppearance()` method. 
 - The first parameter of 'FieldAppearance' is the DIV classes that can be added to this field. 
 - The second parameter represents DIV classes that can be removed from this field. 
@@ -147,21 +147,21 @@ You can use your own customized class by adding them to common.css locatged in d
 
 ##### Example of implementing `DynamicalDropdown`
 
-DynamicalDropdown defines drop-down list on pages, whose options can be fetched at the runtime dynamically or statically. It should be implemented by connector developers. The sample class below shows implementation of a drop-down list, whose options are retrieved by remote procedure call (RPC). The RPC is authenticated by user-input values of two other UIFs &quot;USERNAME&quot; and &quot;PASSWORD&quot;.
+DynamicalDropdown defines drop-down list on pages, whose options can be fetched at the runtime dynamically or statically. It should be implemented by connector developers. The sample class below shows implementation of a drop-down list, whose options are retrieved by remote procedure call (RPC). The RPC is authenticated by user-input values of two other UIFs "USERNAME" and "PASSWORD".
 
 _Consider the following code snippet about the SampleEntityDropdown in SampleWorkPlanIntegration.java_
 
 ```
-new SampleEntityDropdown(SampleConstants.KEY\_RELEASE,&quot;RELEASE&quot;,&quot;block&quot;,true){
+new SampleEntityDropdown(SampleConstants.KEY\_RELEASE,"RELEASE","block",true){
 
     ......
 
     @Override
-    public List&lt;String&gt; getDependencies(){
+    public List<String> getDependencies(){
         return Arrays.asList(new String[]{SampleConstants.KEY\_USERNAME, SampleConstants.KEY\_PASSWORD});
     }
 
-    public List&lt;DynamicalDropdown.Option&gt; getDynamicalOptions(ValueSet values) {
+    public List<DynamicalDropdown.Option> getDynamicalOptions(ValueSet values) {
         if(!values.isAllSet(SampleConstants.KEY\_USERNAME) ||
                 !values.isAllSet(SampleConstants.KEY\_PASSWORD)){
                 return null;
@@ -170,11 +170,11 @@ new SampleEntityDropdown(SampleConstants.KEY\_RELEASE,&quot;RELEASE&quot;,&quot;
         /\* Remote Procedures Calls \*/
 
          /\* Get available projects, authenticated by valueOfUsername:valueOfPassword \*/
-        List&lt;Option&gt; options = new ArrayList&lt;Option&gt;(5);
-        options.add(new Option(&quot;releaseSample 1&quot;,&quot;Release Sample 922&quot;));
-        options.add(new Option(&quot;releaseSample 2&quot;,&quot;Release Sample 932&quot;));
-        options.add(new Option(&quot;releaseSample 3&quot;,&quot;Release Sample 940&quot;));
-        options.add(new Option(&quot;releaseSample 4&quot;,&quot;Release Sample 941&quot;));
+        List<Option> options = new ArrayList<Option>(5);
+        options.add(new Option("releaseSample 1","Release Sample 922"));
+        options.add(new Option("releaseSample 2","Release Sample 932"));
+        options.add(new Option("releaseSample 3","Release Sample 940"));
+        options.add(new Option("releaseSample 4","Release Sample 941"));
 
         /\* END-OF-Remote Procedures Calls \*/
 
