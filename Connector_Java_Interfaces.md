@@ -12,12 +12,9 @@ Table 2 Data interfaces
 
 | Data interface | Description |
 | --- | --- |
-| `ItaskActual` | - `ItaskActual` is a data interface to represent Task Actuals in PPM
-- It will be used as returned result in method `getActuals()` in another data interface `IExternalTask`. |
-| `IExternalTask` | - `IExternalTask` is a data interface to represent a Task in PPM.
-- It will be used as returned result in method `getRootTasks()` in another data interface `IExternalWorkPlan`. |
-| `IExternalWorkPlan` | - `IExternalWorkPlan` is a data interface to represent WorkPlan in PPM.
-- It will be used as returned result in method `getExternalWorkPlan(WorkPlanIntegrationContext context, ValueSet values)``  in integration interface `WorkPlanIntegration`. |
+| `ItaskActual` | - `ItaskActual` is a data interface to represent Task Actuals in PPM<br>- It will be used as returned result in method `getActuals()` in another data interface `IExternalTask`. |
+| `IExternalTask` | - `IExternalTask` is a data interface to represent a Task in PPM.<br>- It will be used as returned result in method `getRootTasks()` in another data interface `IExternalWorkPlan`. |
+| `IExternalWorkPlan` | - `IExternalWorkPlan` is a data interface to represent WorkPlan in PPM.<br>- It will be used as returned result in method `getExternalWorkPlan(WorkPlanIntegrationContext context, ValueSet values)``  in integration interface `WorkPlanIntegration`. |
 | `ExternalWorkItemActualEfforts` | See more details in `ExternalWorkItemActualEfforts`. |
 
   
