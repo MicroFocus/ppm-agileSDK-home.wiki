@@ -7,3 +7,4 @@ To download connectors, follow these links:
 - [PPM Agile SDK connector for HPE ALM Octane](https://github.com/HPSoftware/ppm-octane-connector)
 - [PPM Agile SDK connector for Atlassian Jira](https://github.com/HPSoftware/ppm-jira-connector)
 - [PPM Agile SDK connector for Rally / CA Agile Central](https://github.com/HPSoftware/ppm-rally-connector)
+- [PPM Agile SDK connector for VersionOne](https://github.com/HPSoftware/ppm-versionone-connector)
