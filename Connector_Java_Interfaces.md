@@ -1,21 +1,27 @@
-## Java Interfaces
+## PPM Agile SDK - Java API by Example
 
-This section discusses data interfaces and integration interfaces.
+This section describes PPM Agile SDK Java API through the example of the [Sample Connector](https://github.com/HPSoftware/ppm-agileSDK-home/tree/master/Sample_Connector/src).
 
-### Data interfaces
+### Data model classes
 
-Data interfaces abstract data model to make it consistent with PPM models in integration interfaces. Data interfaces contain a set of interfaces such as `ItaskActual`, `IExternalTask`, `IExternalTask`,  `ExternalWorkItemActualEfforts` and so on.
+Data model classes are used to exchange data with PPM in the Agile SDK. They contain classes that represent tasks, actuals, work plan (for work plan integration) and work items as well as their actual effort info (for timesheet integration).
 
-The following table describes what each data interface represents and where to get them in PPM Integration Agile SDK.
+The following table describes what each data model class represents.
 
-Table 2 Data interfaces
+_Table 2 - Data model classes for Work Plan integration_
 
-| Data interface | Description |
+| Data model class | Description |
 | --- | --- |
-| `ItaskActual` | - `ItaskActual` is a data interface to represent Task Actuals in PPM<br>- It will be used as returned result in method `getActuals()` in another data interface `IExternalTask`. |
-| `IExternalTask` | - `IExternalTask` is a data interface to represent a Task in PPM.<br>- It will be used as returned result in method `getRootTasks()` in another data interface `IExternalWorkPlan`. |
-| `IExternalWorkPlan` | - `IExternalWorkPlan` is a data interface to represent WorkPlan in PPM.<br>- It will be used as returned result in method `getExternalWorkPlan(WorkPlanIntegrationContext context, ValueSet values)``  in integration interface `WorkPlanIntegration`. |
-| `ExternalWorkItemActualEfforts` | See more details in `ExternalWorkItemActualEfforts`. |
+| `[ExternalWorkPlan](https://htmlpreview.github.io/?https://github.com/HPSoftware/ppm-agileSDK-home/master/docs/com/ppm/integration/agilesdk/pm/ExternalWorkPlan.html)` | - `ExternalWorkPlan` represents a single Work Plan in PPM.<br>- It will be used as returned result in method `[#getExternalWorkPlan(WorkPlanIntegrationContext context, ValueSet values)](https://htmlpreview.github.io/?https://github.com/HPSoftware/ppm-agileSDK-home/master/docs/com/ppm/integration/agilesdk/pm/WorkPlanIntegration.html#getExternalWorkPlan-com.ppm.integration.agilesdk.pm.WorkPlanIntegrationContext-com.ppm.integration.agilesdk.ValueSet-)`  in integration interface `WorkPlanIntegration`. |
+| `[ExternalTask](https://htmlpreview.github.io/?https://github.com/HPSoftware/ppm-agileSDK-home/master/docs/com/ppm/integration/agilesdk/pm/ExternalTask.html)` | - `ExternalTask` represents a Task in PPM, with all the schedule &amp; task information. It doesn't include actual information directly.<br>It will be used as returned result in method `#getRootTasks()` in class `[ExternalWorkPlan](https://htmlpreview.github.io/?https://github.com/HPSoftware/ppm-agileSDK-home/master/docs/com/ppm/integration/agilesdk/pm/ExternalWorkPlan.html)`. |
+| `[ExternalTaskAcuals](https://htmlpreview.github.io/?https://github.com/HPSoftware/ppm-agileSDK-home/master/docs/com/ppm/integration/agilesdk/pm/ExternalTaskActuals.html)` | - `ExternalTaskActuals` represents a Task actuals information in PPM. It is always part of a `ExternalTask`.<br>It will be used as returned result in method `#getActuals()` of data model class `[ExternalTask](https://htmlpreview.github.io/?https://github.com/HPSoftware/ppm-agileSDK-home/master/docs/com/ppm/integration/agilesdk/pm/ExternalTask.html)`. |
+
+_Table 3 - Data model classes for Timesheet integration_
+
+| Data model class | Description |
+| --- | --- |
+| `[ExternalWorkItem](https://htmlpreview.github.io/?https://github.com/HPSoftware/ppm-agileSDK-home/master/docs/com/ppm/integration/agilesdk/tm/ExternalWorkItem.html)` | This class represents one timesheet line information. |
+| `[ExternalWorkItemEffortBreakdown](https://htmlpreview.github.io/?https://github.com/HPSoftware/ppm-agileSDK-home/master/docs/com/ppm/integration/agilesdk/tm/ExternalWorkItemEffortBreakdown.html)` | This class represents the daily effort (in hours) for one timesheet line.<br> It is returned by the method `#getEffortBreakDown()` of `[ExternalWorkItem](https://htmlpreview.github.io/?https://github.com/HPSoftware/ppm-agileSDK-home/master/docs/com/ppm/integration/agilesdk/tm/ExternalWorkItem.html)`. |
 
   
 #### ExternalWorkItemActualEfforts

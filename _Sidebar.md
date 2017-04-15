@@ -5,7 +5,7 @@
 - Connector How-to
   - [Requirements](https://github.com/HPSoftware/ppm-agileSDK-home/wiki/Connector_Requirements)
   - [Main Classes](https://github.com/HPSoftware/ppm-agileSDK-home/wiki/Connector_Main_Classes) 
-  - [Java Interfaces](https://github.com/HPSoftware/ppm-agileSDK-home/wiki/Connector_Java_Interfaces) 
+  - [Java API by example](https://github.com/HPSoftware/ppm-agileSDK-home/wiki/Connector_Java_Interfaces) 
   - [UI Widgets](https://github.com/HPSoftware/ppm-agileSDK-home/wiki/Connector_UI_Widgets) 
 - [Labels Translations](https://github.com/HPSoftware/ppm-agileSDK-home/wiki/Translations)
 - [Bundle Packaging](https://github.com/HPSoftware/ppm-agileSDK-home/wiki/Bundle_Packaging)
