@@ -4,14 +4,12 @@ The properties file with English labels (or whatever base language you'll implem
 
 Files with translated labels should be stored in properties files named in the following format: `{CLASS_NAME_OF_INTEGRATIONCONNECTOR}_{SUFFIX_LOCALE}.properties`. For example, `SampleConnector_fr.properties`.
 
-As of PPM 9.40, the supported suffixes of locale in PPM Center are:
-- ar (Arabic)
+As of PPM 9.41, the supported suffixes of locale in PPM Center are:
 - de (German)
 - es (Spanish)
 - fr (French)
 - it (Italian)
 - ja (Japanese)
-- ko (Korean)
 - nl (Dutch)
 - pt\_BR (Brazilian Portuguese)
 - ru (Russian)
