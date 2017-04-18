@@ -32,7 +32,7 @@ After installing the bundle and logging in PPM, the Sample Connector is added to
 _Figure 2: Sample Connector in the "Hybrid Project" tab of the Integration Configurations menu_
 ![Sample Connector ](https://github.com/HPSoftware/ppm-agileSDK-home/wiki/pictures/figure_2_sample_connector.png)
 
-If you want to learn more about existing PPM Integrations, refer to the PPM Integrations guide [**hp\_man\_PPM9.40\_Integrations\_PDF**](https://softwaresupport.hpe.com/group/softwaresupport/search-result/-/facetsearch/document/KM02555393).  If you have more questions about deploying the bundle package, you can check in **Chapter 4: Introduction to PPM integration Agile SDK**.
+If you want to learn more about existing PPM Integrations, refer to the [**PPM Integration Guide**](http://ppm-help.saas.hpe.com/en/9.41/PDFs/Integrations_PDF.pdf).  If you have more questions about deploying the bundle package, you can check in **Chapter 4: Introduction to PPM integration Agile SDK**.
 
 ## Manually deploying the connector jar file
 To manually deploy an Agile SDK connector on PPM:
