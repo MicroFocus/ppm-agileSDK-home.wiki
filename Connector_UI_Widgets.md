@@ -1,24 +1,24 @@
-## UI widgets
+## UI Widgets
 
 All the user input fields (shortened as  **UIFs** ) on pages related to PPM Agile SDK connectors are wrapped up as UI Widgets Java Classes, available from within the Java code.
 
-### UI widgets on customized pages
+### UI widgets on Agile SDK pages
 
 The UI widgets are available on multiple pages:
-- integration configuration page (see Figure 3)
-- project task mapping page (see Figure 4)
-- Time sheet import external data configuration page (see Figure 5)
+- Integration configuration page (see Figure 8)
+- Work plan task mapping page (see Figure 9)
+- Timesheet "import external data" configuration page (see Figure 10)
 
-_Figure 3 - Integration configuration page_
+_Figure 8 - Integration configuration page_
 ![Integration configuration page](https://github.com/HPSoftware/ppm-agileSDK-home/wiki/pictures/figure_3_integration_configuration_page.png)
 
-_Figure 4 - Project task mapping page_
+_Figure 9 - Project task mapping page_
 ![Project task mapping page](https://github.com/HPSoftware/ppm-agileSDK-home/wiki/pictures/figure_4_task_mapping_page.png)
 
-_Figure 5 - Time sheet import external data configuration page_
+_Figure 10 - Time sheet import external data configuration page_
 ![Time sheet import external data configuration page](https://github.com/HPSoftware/ppm-agileSDK-home/wiki/pictures/figure_5_time_sheet_import_configuration.png)
 
-The set of customized pages include but are not limited to the above pages. All the fields in the green frames on the tutorial screenshots are customized fields using provided UI widgets.
+The set of customized pages include but are not limited to the above pages. All the fields in the green frames on the screenshots are using UIFs.
 
 
 ### All UIFs
@@ -41,7 +41,7 @@ _Table 1 - All UIFs_
 
 #### Implementing UIFs
 
-Since all the **UIFs** are a collection of sub-classes inherited from `com.hp.ppm.integration.ui.Field`, this section will first introduce the `Field` class and its methods, and then gives some an example of implementing `getStyleDependencies()` and `getFieldAppearance()` methods, then an example of implementing a `DynamicalDropdown`.
+Since all the **UIFs** are a collection of sub-classes inherited from `com.ppm.integration.agilesdk.ui.Field`, this section will first introduce the `Field` class and its methods, and then give some an example of implementing `getStyleDependencies()` and `getFieldAppearance()` methods, then an example of implementing a `DynamicDropdown` that will fill a dropdown list based on the value at runtime of another field.
 
 Base class - `Field.java`
 
@@ -143,13 +143,15 @@ Meanwhile, the class `FieldAppearance` is provided in the `getFieldAppearance()`
 - The first parameter of 'FieldAppearance' is the DIV classes that can be added to this field. 
 - The second parameter represents DIV classes that can be removed from this field. 
 `FieldAppearance` supports multiple classes separated with commas. Pay attention to the fact that PPM only supports DIV class &#39;.required&#39; and &#39;.disable&#39; for now. 
-You can use your own customized class by adding them to common.css locatged in directory `{PPM_HOME}\deploy\itg.war\integrationcenter\css`.
+You can use your own customized class by adding them to common.css file located in directory `{PPM_HOME}\deploy\itg.war\integrationcenter\css`.
 
-##### Example of implementing `DynamicalDropdown`
+##### Example of implementing `DynamicDropdown`
 
-DynamicalDropdown defines drop-down list on pages, whose options can be fetched at the runtime dynamically or statically. It should be implemented by connector developers. The sample class below shows implementation of a drop-down list, whose options are retrieved by remote procedure call (RPC). The RPC is authenticated by user-input values of two other UIFs "USERNAME" and "PASSWORD".
+DynamicDropdown defines drop-down list on pages, whose options can be fetched at runtime dynamically or statically. It should be implemented by connector developers. 
 
-_Consider the following code snippet about the SampleEntityDropdown in SampleWorkPlanIntegration.java_
+The sample class below shows implementation of a drop-down list, whose options can be retrieved by remote procedure call (RPC). The RPC is authenticated by user-input values of two other UIFs "USERNAME" and "PASSWORD".
+
+_Consider the following code snippet of SampleEntityDropdown in SampleWorkPlanIntegration.java_
 
 ```
 new SampleEntityDropdown(SampleConstants.KEY_RELEASE,"RELEASE","block",true){
@@ -158,28 +160,34 @@ new SampleEntityDropdown(SampleConstants.KEY_RELEASE,"RELEASE","block",true){
 
     @Override
     public List<String> getDependencies(){
-        return Arrays.asList(new String[]{SampleConstants.KEY_USERNAME, SampleConstants.KEY_PASSWORD});
+        return Arrays.asList(new String[]{
+            SampleConstants.KEY_USERNAME,
+            SampleConstants.KEY_PASSWORD,
+        });
     }
 
-    public List<DynamicalDropdown.Option> getDynamicalOptions(ValueSet values) {
-        if(!values.isAllSet(SampleConstants.KEY_USERNAME) ||
-                !values.isAllSet(SampleConstants.KEY_PASSWORD)){
-                return null;
-        }
+	@Override
+	public List<Option> fetchDynamicalOptions(ValueSet values) {
 
-        /* Remote Procedures Calls */
+		if(!values.isAllSet(SampleConstants.KEY_BASE_URL)){
+			return null;
+		}
+		
+		/* Remote Procedures Calls */
 
-         /* Get available projects, authenticated by valueOfUsername:valueOfPassword */
-        List<Option> options = new ArrayList<Option>(5);
-        options.add(new Option("releaseSample 1","Release Sample 922"));
-        options.add(new Option("releaseSample 2","Release Sample 932"));
-        options.add(new Option("releaseSample 3","Release Sample 940"));
-        options.add(new Option("releaseSample 4","Release Sample 941"));
+		/* Get available projects, authenticated by valueOfUsername:valueOfPassword */
+		
+		List<Option> options = new ArrayList<Option>(5);
+		options.add(new Option("releaseSample 1","Release Sample 922"));
+		options.add(new Option("releaseSample 2","Release Sample 932"));
+		options.add(new Option("releaseSample 3","Release Sample 940"));
+		options.add(new Option("releaseSample 4","Release Sample 941"));
 
-        /* END-OF-Remote Procedures Calls */
+		/* END-OF-Remote Procedures Calls */
+		
+		return options;
+	}
 
-        return options;
-    }
 }
 ```
 
