@@ -27,9 +27,6 @@ sh kDeploy.sh –i Connector-SAMPLE
 
 When the installation completes successfully, the following message is displayed: Deployment Connector-SAMPLE has been successfully installed.
 
-
-[\[_Next: Requirements to build your connector_\]](https://github.com/HPSoftware/ppm-agileSDK-home/wiki/Connector_Requirements)
-
 After installing the bundle and logging in PPM, the Sample Connector is added to the Hybrid Project tab on Integration Configurations page (under Open > Administration > Integrations menu).
 
 _Figure 2: Sample Connector in the "Hybrid Project" tab of the Integration Configurations menu_
@@ -44,3 +41,6 @@ To manually deploy an Agile SDK connector on PPM:
 2. copy the connector jar file to <SERVER\_HOME>/deploy/itg.war/WEB-INF/lib. You may need to copy some extra third party library jars too if the connector requires some, though this should be avoided whenever possible to minimize the risk of jars conflicts in future PPM versions.
 3. copy any web content to <SERVER\_HOME>/deploy/itg.war (there are no web content for the Sample connector)
 4. restart PPM
+
+
+[\[_Next: Requirements to build your connector_\]](https://github.com/HPSoftware/ppm-agileSDK-home/wiki/Connector_Requirements)
