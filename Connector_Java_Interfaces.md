@@ -95,9 +95,9 @@ It is easier to create a new connector based on the source code of the Sample co
 
 Data model classes are used to exchange data with PPM in the Agile SDK. They contain classes that represent tasks, actuals, work plan (for work plan integration) and work items as well as their timesheet line actual effort info (for timesheet integration).
 
-The following table describes what each data model class represents.
+The following tables describe what each data model class represents.
 
-_Table 2 - Data model classes for Work Plan integration_
+_Table 1 - Data model classes for Work Plan integration_
 
 | Data model class | Description |
 | --- | --- |
@@ -105,7 +105,7 @@ _Table 2 - Data model classes for Work Plan integration_
 | [`ExternalTask`](https://htmlpreview.github.io/?https://github.com/HPSoftware/ppm-agileSDK-home/master/docs/com/ppm/integration/agilesdk/pm/ExternalTask.html) | - `ExternalTask` represents a Task in PPM, with all the schedule &amp; task information. It doesn't include actual information directly.<br>It will be used as returned result in method `#getRootTasks()` in class [`ExternalWorkPlan`](https://htmlpreview.github.io/?https://github.com/HPSoftware/ppm-agileSDK-home/master/docs/com/ppm/integration/agilesdk/pm/ExternalWorkPlan.html). |
 | [`ExternalTaskActuals`](https://htmlpreview.github.io/?https://github.com/HPSoftware/ppm-agileSDK-home/master/docs/com/ppm/integration/agilesdk/pm/ExternalTaskActuals.html) | - `ExternalTaskActuals` represents a Task actuals information in PPM. It is always part of a `ExternalTask`.<br>It will be used as returned result in method `#getActuals()` of data model class [`ExternalTask`](https://htmlpreview.github.io/?https://github.com/HPSoftware/ppm-agileSDK-home/master/docs/com/ppm/integration/agilesdk/pm/ExternalTask.html). |
 
-_Table 3 - Data model classes for Timesheet integration_
+_Table 2 - Data model classes for Timesheet integration_
 
 | Data model class | Description |
 | --- | --- |
@@ -378,7 +378,7 @@ public class SampleTimeSheetIntegration extends TimeSheetIntegration {
         String errorMessage = null;
         Date startDate;
         Date finishDate;
-        Hashtable<String, Long> effortList = new Hashtable<>();
+        Map<String, Long> effortList = new HashMap<>();
 
         public SampleExternalWorkItem(String Name,long TotalEffort,
                 String ErrorMessage,Date startDate,Date finishDate) {
@@ -461,7 +461,7 @@ _Figure 7 - Sample code (`getExternalWorkItemsByTasks()`) is called in this Time
 
 `com.ppm.integration.agilesdk.tm.ExternalWorkItemEffortBreakdown` is a data class used for storing external work item&#39;s efforts. It contains actual daily effort, in hours, which are retrieved from the 3rd-party application. The class is used as the return type of method `ExternalWorkItem#getEffortBreakDown()`.
 
-The full javadoc of class `ExternalWorkItemEffortBreakdown` is provided [here](https://htmlpreview.github.io/?https://github.com/HPSoftware/ppm-agileSDK-home/master/docs/com/ppm/integration/agilesdk/tm/ExternalWorkItemEffortBreakdown.html), but basically all you have to do in method `#getEffortBreakDown()` is instantiate a new `ExternalWorkItemEffortBreakdown` instance and fill it with daily hour info by calling `#addEffort(java.util.Date day, double effort)` or `#addEffort(java.lang.String date, double effort)` (this method takes date in format "YYYY-MM-DD".
+The full javadoc of class `ExternalWorkItemEffortBreakdown` is provided [here](https://htmlpreview.github.io/?https://github.com/HPSoftware/ppm-agileSDK-home/master/docs/com/ppm/integration/agilesdk/tm/ExternalWorkItemEffortBreakdown.html), but basically all you have to do in method `#getEffortBreakDown()` is instantiate a new `ExternalWorkItemEffortBreakdown` instance and fill it with daily hour info by calling `#addEffort(java.util.Date day, double effort)` or `#addEffort(java.lang.String date, double effort)` (this method takes date in format "YYYY-MM-DD").
 
 
 
