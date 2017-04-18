@@ -133,7 +133,7 @@ new PlainText(SampleConstants.KEY_NAME,"CREATE_RELEASE_NAME","","block",false)
 }
 ```
 
-_Figure 6 - Style Dependencies_
+_Figure 11 - Style Dependencies_
 ![Style Dependencies](https://github.com/HPSoftware/ppm-agileSDK-home/wiki/pictures/figure_6_style_dependencies.png)
 
 
@@ -191,6 +191,6 @@ new SampleEntityDropdown(SampleConstants.KEY_RELEASE,"RELEASE","block",true){
 }
 ```
 
-_Figure 7 - Data Dependencies_
+_Figure 12 - Data Dependencies_
 ![Data Dependencies](https://github.com/HPSoftware/ppm-agileSDK-home/wiki/pictures/figure_7_data_dependencies.png)
 
