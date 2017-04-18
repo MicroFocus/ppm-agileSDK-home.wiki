@@ -464,4 +464,4 @@ _Figure 7 - Sample code (`getExternalWorkItemsByTasks()`) is called in this Time
 The full javadoc of class `ExternalWorkItemEffortBreakdown` is provided [here](https://htmlpreview.github.io/?https://github.com/HPSoftware/ppm-agileSDK-home/master/docs/com/ppm/integration/agilesdk/tm/ExternalWorkItemEffortBreakdown.html), but basically all you have to do in method `#getEffortBreakDown()` is instantiate a new `ExternalWorkItemEffortBreakdown` instance and fill it with daily hour info by calling `#addEffort(java.util.Date day, double effort)` or `#addEffort(java.lang.String date, double effort)` (this method takes date in format "YYYY-MM-DD").
 
 
-
+[\[_Next: UI Widgets_\]](https://github.com/HPSoftware/ppm-agileSDK-home/wiki/Connector_UI_Widgets) 

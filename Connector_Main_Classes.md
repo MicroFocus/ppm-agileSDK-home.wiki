@@ -7,3 +7,6 @@ Implementing a connector for the PPM Agile SDK requires to extend the following 
   - If you want your connector to suppport timesheet integration, [`TimeSheetIntegration`](https://htmlpreview.github.io/?https://github.com/HPSoftware/ppm-agileSDK-home/master/docs/com/ppm/integration/agilesdk/tm/TimeSheetIntegration.html)
 
 In the following chapter, we'll go through the code of the Sample Connector that implements these classes, to understand the purpose of each method that can or must be overridden.
+
+
+[\[_Next: Java API by example_\]](https://github.com/HPSoftware/ppm-agileSDK-home/wiki/Connector_Java_Interfaces) 

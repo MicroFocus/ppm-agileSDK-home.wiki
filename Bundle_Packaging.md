@@ -70,3 +70,6 @@ _Figure 13 - Example for where to put ant configuration file and env.bat_
 When you package the connector bundle, make sure the following files are correctly updated: Env, Env.bat, Build.xml, Build-connector.xml, Build-properties, Webcontent, META-INF-service, deploy.info.tpl. 
 
 You can execute **env**  first, then execute **ant** under your project folder which contain your **env.bat** and **build.xml** in a command window. This will build a JAR bundle, for example `**ppm-941-Connector-SAMPLE.jar**`.
+
+
+[\[_Next: Connector management REST API_\]](https://github.com/HPSoftware/ppm-agileSDK-home/wiki/REST_API)

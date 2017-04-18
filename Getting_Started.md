@@ -27,6 +27,9 @@ sh kDeploy.sh –i Connector-SAMPLE
 
 When the installation completes successfully, the following message is displayed: Deployment Connector-SAMPLE has been successfully installed.
 
+
+[\[_Next: Requirements to build your connector_\]](https://github.com/HPSoftware/ppm-agileSDK-home/wiki/Connector_Requirements)
+
 After installing the bundle and logging in PPM, the Sample Connector is added to the Hybrid Project tab on Integration Configurations page (under Open > Administration > Integrations menu).
 
 _Figure 2: Sample Connector in the "Hybrid Project" tab of the Integration Configurations menu_

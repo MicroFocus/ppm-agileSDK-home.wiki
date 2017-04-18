@@ -26,3 +26,6 @@ Data synchronization from the agile tool can be schdeduled at fixed interval usi
 You can import daily effort from Agile tool to PPM timesheets. This will save users' time by avoiding double-entry, and increase the timesheets adoption and data quality. 
 
 We still expect users to edit the time once imported into the PPM timesheets for ensuring compliance policies, so there is no way to automate synchronization of timesheet information from agile tools. This is a manual sync that has to be triggered from the timesheet entry page.
+
+
+[\[_Next: Getting Started_\]](https://github.com/HPSoftware/ppm-agileSDK-home/wiki/Getting_Started)

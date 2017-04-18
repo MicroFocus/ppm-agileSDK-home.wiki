@@ -1,4 +1,6 @@
-# Agile SDK REST API Reference
+# PPM Agile SDK REST API Reference
+
+If you need to add connector instances or create work plan task mapping to your PPM environment in an automated way (for example when a new release is created in an agile tool), you should use the following REST APIs.
 
 ### Connector
 
@@ -261,7 +263,6 @@
 *PUT /itg/rest2/integration/workplan/mapping/{MAPPING_ID}/sync*
 
 
-
-
-
 -----
+
+[\[_Back to PPM Agile SDK Wiki home_\]](https://github.com/HPSoftware/ppm-agileSDK-home/wiki)
