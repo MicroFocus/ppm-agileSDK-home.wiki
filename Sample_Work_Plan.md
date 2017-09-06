@@ -193,7 +193,7 @@ _Figure 5 - Sample code (`getCustomDetailPage()`) is called in this page_
 
 _The following two lines can be inserted into custom jsp pages to retrieve run-time context and parameters._
 
-    ```
+```
 <%@ include file="/integrationcenter/sdk/include-workplan-integration.jsp" %>
 <%
     ValueSet values = (ValueSet) request.getAttribute(JspConstants.WORKPLAN_INTEGRATION_VALUE_SET);
