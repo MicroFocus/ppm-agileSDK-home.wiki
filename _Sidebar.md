@@ -1,13 +1,19 @@
 - [PPM Agile SDK Home](https://github.com/HPSoftware/ppm-agileSDK-home/wiki)
 - Introduction
-  - [Overview](https://github.com/HPSoftware/ppm-agileSDK-home/wiki/Overview)
-  - [Getting Started](https://github.com/HPSoftware/ppm-agileSDK-home/wiki/Getting_Started)
+  - [Overview](https://github.com/HPSoftware/ppm-agileSDK-home/wiki/Intro_Overview)
+  - [Connectors Feature Matrix](https://github.com/HPSoftware/ppm-agileSDK-home/wiki/Intro_Connectors_Feature_Matrix)
+  - [Getting Started](https://github.com/HPSoftware/ppm-agileSDK-home/wiki/Intro_Getting_Started)
 - Connector How-to
   - [Requirements](https://github.com/HPSoftware/ppm-agileSDK-home/wiki/Connector_Requirements)
   - [Main Classes](https://github.com/HPSoftware/ppm-agileSDK-home/wiki/Connector_Main_Classes) 
-  - [Java API by example](https://github.com/HPSoftware/ppm-agileSDK-home/wiki/Connector_Java_Interfaces) 
+  - [Java API by example](https://github.com/HPSoftware/ppm-agileSDK-home/wiki/Connector_Java_Interfaces)
+    - [Integration Connector](https://github.com/HPSoftware/ppm-agileSDK-home/wiki/Sample_Integration_Connector)
+    - [Work Plan Integration](https://github.com/HPSoftware/ppm-agileSDK-home/wiki/Sample_Work_Plan)
+    - [Timesheet Integration](https://github.com/HPSoftware/ppm-agileSDK-home/wiki/Sample_Timesheet)
+    - [Agile Data Integration](https://github.com/HPSoftware/ppm-agileSDK-home/wiki/Sample_Agile_Data)
+    - [Portfolio Epic Integration](https://github.com/HPSoftware/ppm-agileSDK-home/wiki/Sample_Portfolio_Epic)
+    - [KPI Sync Integration](https://github.com/HPSoftware/ppm-agileSDK-home/wiki/Sample_KPI_Import)
   - [UI Widgets](https://github.com/HPSoftware/ppm-agileSDK-home/wiki/Connector_UI_Widgets) 
 - [Labels Translations](https://github.com/HPSoftware/ppm-agileSDK-home/wiki/Translations)
 - [Bundle Packaging](https://github.com/HPSoftware/ppm-agileSDK-home/wiki/Bundle_Packaging)
 - [REST API](https://github.com/HPSoftware/ppm-agileSDK-home/wiki/REST_API)
-	
