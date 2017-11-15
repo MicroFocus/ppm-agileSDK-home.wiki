@@ -1,7 +1,7 @@
 # Agile SDK Connectors Feature Matrix
 
 Some Agile SDK connectors are available, with their source code available on GitHub.
-Below table lists the connectors and the Agile SDK features they are currently implemented.
+Below table lists the connectors and the Agile SDK features they are currently implementing.
 
  Integration name  | Workplan Integration | Timesheet Integration | Agile Data | Portfolio Epics | KPI Import
  ----------------- | -------------------- | --------------------- | --------------- | ---------- | ----------
