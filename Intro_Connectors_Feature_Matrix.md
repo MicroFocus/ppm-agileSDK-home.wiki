@@ -6,8 +6,8 @@ Below table lists the connectors and the Agile SDK features they are currently i
  Integration name  | Workplan Integration | Timesheet Integration | Agile Data | Portfolio Epics | KPI Import
  ----------------- | -------------------- | --------------------- | --------------- | ---------- | ----------
  _Since PPM Version_ | 9.41 | 9.41 | 9.41 | 9.42 | 9.42
- [ALM Octane](https://github.com/HPSoftware/ppm-octane-connector) | ✔ | ✔ | ✔ | ✔  | ✔
- [Altlassian Jira](https://github.com/HPSoftware/ppm-jira-connector) | ✔ | ✔ | ✔ (Since 9.42) | ✔ | ✔
+ [ALM Octane](https://github.com/HPSoftware/ppm-octane-connector) | ✔ | ✔ | ✔ | ✔  | ✘
+ [Altlassian Jira](https://github.com/HPSoftware/ppm-jira-connector) | ✔ | ✔ | ✔ (Since 9.42) | ✔ | ✘
  [HPE Agile Manager](https://github.com/HPSoftware/ppm-agm-connector) | ✔ | ✔ | ✘ | ✘ | ✘
  [CA Agile Central (Rally)](https://github.com/HPSoftware/ppm-rally-connector) | ✔ | ✔ | ✘ | ✘ | ✘
  [VersionOne](https://github.com/HPSoftware/ppm-versionone-connector) | ✔ | ✔ | ✘ | ✘ | ✘
