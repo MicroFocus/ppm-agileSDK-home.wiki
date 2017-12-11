@@ -2,13 +2,13 @@
 
 ### KpiImportIntegration
 
-The abstract class to extend ([`KpiImportIntegration`](https://htmlpreview.github.io/?https://github.com/HPSoftware/ppm-agileSDK-home/master/docs/com/ppm/integration/agilesdk/kpi/KpiImportIntegration.html)) has only one method:
+The abstract class to extend ([`KpiImportIntegration`](https://htmlpreview.github.io/?https://github.com/MicroFocus/ppm-agileSDK-home/master/docs/com/ppm/integration/agilesdk/kpi/KpiImportIntegration.html)) has only one method:
 
 - `getKpiValues()`:  The connector configuration is passed as a paramter, and a Map of KPI values indexed by KPI IDs should be returned. Note that the KPI values will be recorded in PPM at the date this code is invoked. It is not possible to return a KPI value for a different date.
 
 It is important to note that the `getKpiValues()` method will be called for each configured instance of connector whenever the _"KPI Import Service"_ will run. There is no way for the connector to control when it will run, but the logic of the connector could decide not to return a KPI value, for example if the service runs every 24 hours but that we'd like to import a specific KPI every week or every month.
 
-In order for the connector to get some information on the KPIs available in PPM (_Name, ID, date and value of latest KPI measure_), we introduced the class [`KpiProvider`](https://htmlpreview.github.io/?https://github.com/HPSoftware/ppm-agileSDK-home/master/docs/com/ppm/integration/agilesdk/provider/KpiProvider.html). You can see an example of how this `KpiProvider` is used in the below source code of the Sample Connector KPI Import integration.
+In order for the connector to get some information on the KPIs available in PPM (_Name, ID, date and value of latest KPI measure_), we introduced the class [`KpiProvider`](https://htmlpreview.github.io/?https://github.com/MicroFocus/ppm-agileSDK-home/master/docs/com/ppm/integration/agilesdk/provider/KpiProvider.html). You can see an example of how this `KpiProvider` is used in the below source code of the Sample Connector KPI Import integration.
 
 _File: `SampleKpiImportIntegration.java`_
 
@@ -38,7 +38,7 @@ public class SampleKpiImportIntegration extends KpiImportIntegration {
 ```
 
 
-The [`KpiProvider`](https://htmlpreview.github.io/?https://github.com/HPSoftware/ppm-agileSDK-home/master/docs/com/ppm/integration/agilesdk/provider/KpiProvider.html) gives you the following information:
+The [`KpiProvider`](https://htmlpreview.github.io/?https://github.com/MicroFocus/ppm-agileSDK-home/master/docs/com/ppm/integration/agilesdk/provider/KpiProvider.html) gives you the following information:
 
 - `getAllKpis()`: Returns all the KPIs currently created in PPM. You shouldn't call that method in your connector unless you really have to.
 
@@ -51,4 +51,4 @@ The [`KpiProvider`](https://htmlpreview.github.io/?https://github.com/HPSoftware
 - `searchKpisByName(String searchText)`: Search for the KPIs with a name containing the search String, case insensitive.
 
 
-[\[_Next: UI Widgets_\]](https://github.com/HPSoftware/ppm-agileSDK-home/wiki/Connector_UI_Widgets)
+[\[_Next: UI Widgets_\]](https://github.com/MicroFocus/ppm-agileSDK-home/wiki/Connector_UI_Widgets)

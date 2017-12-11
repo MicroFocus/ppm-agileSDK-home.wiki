@@ -267,4 +267,4 @@ These APIs are documented since PPM 9.42 in the "Integrations" section of the **
 
 -----
 
-[\[_Back to PPM Agile SDK Wiki home_\]](https://github.com/HPSoftware/ppm-agileSDK-home/wiki)
+[\[_Back to PPM Agile SDK Wiki home_\]](https://github.com/MicroFocus/ppm-agileSDK-home/wiki)

@@ -2,11 +2,11 @@
 
 ## Clone Sample Connector repository
 
-Clone this repository (git clone https://github.com/HPSoftware/ppm-agileSDK-home.git). It contains:
-- [Source code](https://github.com/HPSoftware/ppm-agileSDK-home/tree/master/Sample_Connector/src) of the Sample connector used for this tutorial
-- [Sample connector bundle packages](https://github.com/HPSoftware/ppm-agileSDK-home/tree/master/Sample_Connector/dist), to install it on PPM with kDeploy.sh.
-- [Sample connector jar](https://github.com/HPSoftware/ppm-agileSDK-home/tree/master/Sample_Connector/dist/connector-sample-impl.jar) file, if you prefer to install the connector manually.
-- [Javadoc](http://htmlpreview.github.io/?https://github.com/HPSoftware/ppm-agileSDK-home/blob/master/docs/index.html) of PPM Agile SDK API
+Clone this repository (git clone https://github.com/MicroFocus/ppm-agileSDK-home.git). It contains:
+- [Source code](https://github.com/MicroFocus/ppm-agileSDK-home/tree/master/Sample_Connector/src) of the Sample connector used for this tutorial
+- [Sample connector bundle packages](https://github.com/MicroFocus/ppm-agileSDK-home/tree/master/Sample_Connector/dist), to install it on PPM with kDeploy.sh.
+- [Sample connector jar](https://github.com/MicroFocus/ppm-agileSDK-home/tree/master/Sample_Connector/dist/connector-sample-impl.jar) file, if you prefer to install the connector manually.
+- [Javadoc](http://htmlpreview.github.io/?https://github.com/MicroFocus/ppm-agileSDK-home/blob/master/docs/index.html) of PPM Agile SDK API
 
 To test the Sample connector, you will need to deploy it on PPM. This can be done in two ways:
 
@@ -30,7 +30,7 @@ When the installation completes successfully, the following message is displayed
 After installing the bundle and logging in PPM, the Sample Connector is added to the Hybrid Project tab on Integration Configurations page (under Open > Administration > Integrations menu).
 
 _Figure 2: Sample Connector in the "Hybrid Project" tab of the Integration Configurations menu_
-![Sample Connector ](https://github.com/HPSoftware/ppm-agileSDK-home/wiki/pictures/figure_2_sample_connector.png)
+![Sample Connector ](https://github.com/MicroFocus/ppm-agileSDK-home/wiki/pictures/figure_2_sample_connector.png)
 
 If you want to learn more about existing PPM Integrations, refer to the [**PPM Integration Guide**](http://ppm-help.saas.hpe.com/en/latest/PDFs/Integrations_PDF.pdf).  If you have more questions about deploying the bundle package, you can check in **Chapter 4: Introduction to PPM integration Agile SDK**.
 
@@ -42,4 +42,4 @@ To manually deploy an Agile SDK connector on PPM:
 3. Copy any web content to <SERVER\_HOME>/deploy/itg.war (there are no web content for the Sample connector).
 4. Restart PPM.
 
-[\[_Next: Requirements to build your connector_\]](https://github.com/HPSoftware/ppm-agileSDK-home/wiki/Connector_Requirements)
+[\[_Next: Requirements to build your connector_\]](https://github.com/MicroFocus/ppm-agileSDK-home/wiki/Connector_Requirements)

@@ -6,10 +6,10 @@ The work plan integration allows to expose some of the Agile entities (Stories, 
 
 The abstract class `com.ppm.integration.agilesdk.pm.WorkPlanIntegration` provides extension on  **PPM work plan** , which can synchronize tasks from external applications, such as  **ALM Octane**, **CA Agile Central (Rally)**  or  **VersionOne**.
 
-Let's look at the key methods of class [`WorkPlanIntegration`](https://htmlpreview.github.io/?https://github.com/HPSoftware/ppm-agileSDK-home/master/docs/com/ppm/integration/agilesdk/pm/WorkPlanIntegration.html)
+Let's look at the key methods of class [`WorkPlanIntegration`](https://htmlpreview.github.io/?https://github.com/MicroFocus/ppm-agileSDK-home/master/docs/com/ppm/integration/agilesdk/pm/WorkPlanIntegration.html)
 
 - `getMappingConfigurationFields()`
-This method defines the user-input fields for task mapping page. (See the [UI Widgets section](https://github.com/HPSoftware/ppm-agileSDK-home/wiki/Connector_UI_Widgets)). All the fields will show on Figure 3 (for example username, password and so on).
+This method defines the user-input fields for task mapping page. (See the [UI Widgets section](https://github.com/MicroFocus/ppm-agileSDK-home/wiki/Connector_UI_Widgets)). All the fields will show on Figure 3 (for example username, password and so on).
 
 - `linkTaskWithExternal()`
 This method is a callback method when the mapping relationship between the PPM linked task and the external application is established. It will execute when the Submit button is clicked.
@@ -25,7 +25,7 @@ This method should implement the logic that will retrieve data from the external
 - `getCustomDetailPage()`
 This method defines the URL of customized page, which will be displayed in the "Hybrid Project" tab on the Task Details page of the mapped task. Any JSP or HTML page in the standard PPM instance or customized page can be referenced by this method.
 
-    _File: [`SampleWorkPlanIntegration.java`](https://github.com/HPSoftware/ppm-agileSDK-home/blob/master/sample-connector/src/com/ppm/integration/agilesdk/connector/sample/SampleWorkPlanIntegration.java)_
+    _File: [`SampleWorkPlanIntegration.java`](https://github.com/MicroFocus/ppm-agileSDK-home/blob/master/sample-connector/src/com/ppm/integration/agilesdk/connector/sample/SampleWorkPlanIntegration.java)_
 
 ```
 public class SampleWorkPlanIntegration extends WorkPlanIntegration{
@@ -182,12 +182,12 @@ public class SampleWorkPlanIntegration extends WorkPlanIntegration{
 ```
 
 _Figure 4 - Sample code (`getMappingConfigurationFields()`) is called in project task mapping page_
-![Sample code in project task mapping page](https://github.com/HPSoftware/ppm-agileSDK-home/wiki/pictures/figure_9_sample_code_in_work_plan_mapping_page.png)
+![Sample code in project task mapping page](https://github.com/MicroFocus/ppm-agileSDK-home/wiki/pictures/figure_9_sample_code_in_work_plan_mapping_page.png)
 
 The following picture is the last step when mapping PPM task with agile tool. It will show custom page that returns as a result of function getCustomDetailPage. The page will show at the green frame part in Figure 5.
 
 _Figure 5 - Sample code (`getCustomDetailPage()`) is called in this page_
-![Sample code in work plan task hybrid tab](https://github.com/HPSoftware/ppm-agileSDK-home/wiki/pictures/figure_10_sample_code_getCustomDetailsPage_called_in_page.png)
+![Sample code in work plan task hybrid tab](https://github.com/MicroFocus/ppm-agileSDK-home/wiki/pictures/figure_10_sample_code_getCustomDetailsPage_called_in_page.png)
 
 **NOTE**
 
@@ -202,7 +202,7 @@ _The following two lines can be inserted into custom jsp pages to retrieve run-t
 ```
 
 _Figure 6 - Sample code (`getExternalWorkPlan()`) is called when clicking on the agile tool icon or when the "External Work Plan Sync" Service runs.
-![Sample code to retrieve tasks from an external application](https://github.com/HPSoftware/ppm-agileSDK-home/wiki/pictures/figure_11_getExternalWorkplan_called_in_background.png)
+![Sample code to retrieve tasks from an external application](https://github.com/MicroFocus/ppm-agileSDK-home/wiki/pictures/figure_11_getExternalWorkplan_called_in_background.png)
 
 ### Data model classes
 
@@ -214,8 +214,8 @@ _Table 1 - Data model classes for Work Plan integration_
 
 | Data model class | Description |
 | --- | --- |
-| [`ExternalWorkPlan`](https://htmlpreview.github.io/?https://github.com/HPSoftware/ppm-agileSDK-home/master/docs/com/ppm/integration/agilesdk/pm/ExternalWorkPlan.html) | - `ExternalWorkPlan` represents a single Work Plan in PPM.<br>- It will be used as returned result in method [`#getExternalWorkPlan(WorkPlanIntegrationContext context, ValueSet values)`](https://htmlpreview.github.io/?https://github.com/HPSoftware/ppm-agileSDK-home/master/docs/com/ppm/integration/agilesdk/pm/WorkPlanIntegration.html#getExternalWorkPlan-com.ppm.integration.agilesdk.pm.WorkPlanIntegrationContext-com.ppm.integration.agilesdk.ValueSet-)  in integration interface `WorkPlanIntegration`. |
-| [`ExternalTask`](https://htmlpreview.github.io/?https://github.com/HPSoftware/ppm-agileSDK-home/master/docs/com/ppm/integration/agilesdk/pm/ExternalTask.html) | - `ExternalTask` represents a Task in PPM, with all the schedule &amp; task information. It doesn't include actual information directly.<br>It will be used as returned result in method `#getRootTasks()` in class [`ExternalWorkPlan`](https://htmlpreview.github.io/?https://github.com/HPSoftware/ppm-agileSDK-home/master/docs/com/ppm/integration/agilesdk/pm/ExternalWorkPlan.html). |
-| [`ExternalTaskActuals`](https://htmlpreview.github.io/?https://github.com/HPSoftware/ppm-agileSDK-home/master/docs/com/ppm/integration/agilesdk/pm/ExternalTaskActuals.html) | - `ExternalTaskActuals` represents a Task actuals information in PPM. It is always part of a `ExternalTask`.<br>It will be used as returned result in method `#getActuals()` of data model class [`ExternalTask`](https://htmlpreview.github.io/?https://github.com/HPSoftware/ppm-agileSDK-home/master/docs/com/ppm/integration/agilesdk/pm/ExternalTask.html). |
+| [`ExternalWorkPlan`](https://htmlpreview.github.io/?https://github.com/MicroFocus/ppm-agileSDK-home/master/docs/com/ppm/integration/agilesdk/pm/ExternalWorkPlan.html) | - `ExternalWorkPlan` represents a single Work Plan in PPM.<br>- It will be used as returned result in method [`#getExternalWorkPlan(WorkPlanIntegrationContext context, ValueSet values)`](https://htmlpreview.github.io/?https://github.com/MicroFocus/ppm-agileSDK-home/master/docs/com/ppm/integration/agilesdk/pm/WorkPlanIntegration.html#getExternalWorkPlan-com.ppm.integration.agilesdk.pm.WorkPlanIntegrationContext-com.ppm.integration.agilesdk.ValueSet-)  in integration interface `WorkPlanIntegration`. |
+| [`ExternalTask`](https://htmlpreview.github.io/?https://github.com/MicroFocus/ppm-agileSDK-home/master/docs/com/ppm/integration/agilesdk/pm/ExternalTask.html) | - `ExternalTask` represents a Task in PPM, with all the schedule &amp; task information. It doesn't include actual information directly.<br>It will be used as returned result in method `#getRootTasks()` in class [`ExternalWorkPlan`](https://htmlpreview.github.io/?https://github.com/MicroFocus/ppm-agileSDK-home/master/docs/com/ppm/integration/agilesdk/pm/ExternalWorkPlan.html). |
+| [`ExternalTaskActuals`](https://htmlpreview.github.io/?https://github.com/MicroFocus/ppm-agileSDK-home/master/docs/com/ppm/integration/agilesdk/pm/ExternalTaskActuals.html) | - `ExternalTaskActuals` represents a Task actuals information in PPM. It is always part of a `ExternalTask`.<br>It will be used as returned result in method `#getActuals()` of data model class [`ExternalTask`](https://htmlpreview.github.io/?https://github.com/MicroFocus/ppm-agileSDK-home/master/docs/com/ppm/integration/agilesdk/pm/ExternalTask.html). |
 
-[\[_Next: Timesheet Integration_\]](https://github.com/HPSoftware/ppm-agileSDK-home/wiki/Sample_Timesheet)
+[\[_Next: Timesheet Integration_\]](https://github.com/MicroFocus/ppm-agileSDK-home/wiki/Sample_Timesheet)

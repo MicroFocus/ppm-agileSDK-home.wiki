@@ -11,7 +11,7 @@ This tutorial leads you step by step through the development of a sample connect
 By using the Agile SDK, PPM can be integrated with any agile management tool by using a connector. You can create a new connector for an agile tool by implementing the Agile SDK, available in Java language.
 
 _Figure 1 - Relationship between PPM and Agile Tools_
-![Relationship between PPM and Agile Tools](https://github.com/HPSoftware/ppm-agileSDK-home/wiki/pictures/figure_1_relationship_between_PPM_and_agile_tools.png)
+![Relationship between PPM and Agile Tools](https://github.com/MicroFocus/ppm-agileSDK-home/wiki/pictures/figure_1_relationship_between_PPM_and_agile_tools.png)
 
 ## Supported Use Cases
 
@@ -48,5 +48,5 @@ KPI management has been introduced in PPM 9.42. The value of these KPIs can be e
 It's important to note that a connector can only insert values into existing KPIs, it cannot create KPIs by itself.
 
 
-[\[_Next: Connectors Feature Matrix_\]](https://github.com/HPSoftware/ppm-agileSDK-home/wiki/Intro_Connectors_Feature_Matrix)
+[\[_Next: Connectors Feature Matrix_\]](https://github.com/MicroFocus/ppm-agileSDK-home/wiki/Intro_Connectors_Feature_Matrix)
 

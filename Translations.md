@@ -17,7 +17,7 @@ As of PPM 9.41, the supported suffixes of locale in PPM Center are:
 - tr (Turkish)
 - zh\_CN (Simplified Chinese)
 
-All Resource files should be located in the same folder as the class file implementing the interface `IntegrationConnector` (see  [Bundle Packaging](https://github.com/HPSoftware/ppm-agileSDK-home/wiki/Bundle_Packaging) section).
+All Resource files should be located in the same folder as the class file implementing the interface `IntegrationConnector` (see  [Bundle Packaging](https://github.com/MicroFocus/ppm-agileSDK-home/wiki/Bundle_Packaging) section).
 
 
-[\[_Next: Connector Bundle Packaging_\]](https://github.com/HPSoftware/ppm-agileSDK-home/wiki/Bundle_Packaging)
+[\[_Next: Connector Bundle Packaging_\]](https://github.com/MicroFocus/ppm-agileSDK-home/wiki/Bundle_Packaging)

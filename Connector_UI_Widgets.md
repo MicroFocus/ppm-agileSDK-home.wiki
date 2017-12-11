@@ -10,13 +10,13 @@ The UI widgets are available on multiple pages:
 - Timesheet "import external data" configuration page (see Figure 10)
 
 _Figure 8 - Integration configuration page_
-![Integration configuration page](https://github.com/HPSoftware/ppm-agileSDK-home/wiki/pictures/figure_3_integration_configuration_page.png)
+![Integration configuration page](https://github.com/MicroFocus/ppm-agileSDK-home/wiki/pictures/figure_3_integration_configuration_page.png)
 
 _Figure 9 - Project task mapping page_
-![Project task mapping page](https://github.com/HPSoftware/ppm-agileSDK-home/wiki/pictures/figure_4_task_mapping_page.png)
+![Project task mapping page](https://github.com/MicroFocus/ppm-agileSDK-home/wiki/pictures/figure_4_task_mapping_page.png)
 
 _Figure 10 - Time sheet import external data configuration page_
-![Time sheet import external data configuration page](https://github.com/HPSoftware/ppm-agileSDK-home/wiki/pictures/figure_5_time_sheet_import_configuration.png)
+![Time sheet import external data configuration page](https://github.com/MicroFocus/ppm-agileSDK-home/wiki/pictures/figure_5_time_sheet_import_configuration.png)
 
 The set of customized pages include but are not limited to the above pages. All the fields in the green frames on the screenshots are using UIFs.
 
@@ -29,13 +29,13 @@ _Table 1 - All UIFs_
 
 | **UIF&#39;s** class | Label &amp; input field |
 | ------------------- | ----------------------- |
-| PlainText | ![PlainText](https://github.com/HPSoftware/ppm-agileSDK-home/wiki/pictures/uiwidgets/PlainText.png) |
-| PasswordText | ![PasswordText](https://github.com/HPSoftware/ppm-agileSDK-home/wiki/pictures/uiwidgets/PasswordText.png) |
-| CheckBox | ![CheckBox](https://github.com/HPSoftware/ppm-agileSDK-home/wiki/pictures/uiwidgets/CheckBox.png) |
-| NumberText | ![NumberText](https://github.com/HPSoftware/ppm-agileSDK-home/wiki/pictures/uiwidgets/NumberText.png) |
-| LabelText | ![LabelText](https://github.com/HPSoftware/ppm-agileSDK-home/wiki/pictures/uiwidgets/LabelText.png) |
-| DynamicDropdown | ![DynamicDropdown](https://github.com/HPSoftware/ppm-agileSDK-home/wiki/pictures/uiwidgets/DynamicDropdown.png) |
-| DatePicker | ![DatePicker](https://github.com/HPSoftware/ppm-agileSDK-home/wiki/pictures/uiwidgets/DatePicker.png) |
+| PlainText | ![PlainText](https://github.com/MicroFocus/ppm-agileSDK-home/wiki/pictures/uiwidgets/PlainText.png) |
+| PasswordText | ![PasswordText](https://github.com/MicroFocus/ppm-agileSDK-home/wiki/pictures/uiwidgets/PasswordText.png) |
+| CheckBox | ![CheckBox](https://github.com/MicroFocus/ppm-agileSDK-home/wiki/pictures/uiwidgets/CheckBox.png) |
+| NumberText | ![NumberText](https://github.com/MicroFocus/ppm-agileSDK-home/wiki/pictures/uiwidgets/NumberText.png) |
+| LabelText | ![LabelText](https://github.com/MicroFocus/ppm-agileSDK-home/wiki/pictures/uiwidgets/LabelText.png) |
+| DynamicDropdown | ![DynamicDropdown](https://github.com/MicroFocus/ppm-agileSDK-home/wiki/pictures/uiwidgets/DynamicDropdown.png) |
+| DatePicker | ![DatePicker](https://github.com/MicroFocus/ppm-agileSDK-home/wiki/pictures/uiwidgets/DatePicker.png) |
 | LineBreaker | LineBreaker is a special type of UIF, purely for page layout turning. A UIF after a LineBreaker will start in a new line. |
 | LineHr | LineHr is a special type of UIF, purely for page layout. It is used to show a black break line. |
 
@@ -134,7 +134,7 @@ new PlainText(SampleConstants.KEY_NAME,"CREATE_RELEASE_NAME","","block",false)
 ```
 
 _Figure 11 - Style Dependencies_
-![Style Dependencies](https://github.com/HPSoftware/ppm-agileSDK-home/wiki/pictures/figure_6_style_dependencies.png)
+![Style Dependencies](https://github.com/MicroFocus/ppm-agileSDK-home/wiki/pictures/figure_6_style_dependencies.png)
 
 
 The code in the Sample connector works as follows:
@@ -192,7 +192,7 @@ new SampleEntityDropdown(SampleConstants.KEY_RELEASE,"RELEASE","block",true){
 ```
 
 _Figure 12 - Data Dependencies_
-![Data Dependencies](https://github.com/HPSoftware/ppm-agileSDK-home/wiki/pictures/figure_7_data_dependencies.png)
+![Data Dependencies](https://github.com/MicroFocus/ppm-agileSDK-home/wiki/pictures/figure_7_data_dependencies.png)
 
 
-[\[_Next: Labels Translations_\]](https://github.com/HPSoftware/ppm-agileSDK-home/wiki/Translations)
+[\[_Next: Labels Translations_\]](https://github.com/MicroFocus/ppm-agileSDK-home/wiki/Translations)

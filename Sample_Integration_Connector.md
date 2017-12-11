@@ -2,7 +2,7 @@
 
 The main class of the integration bundle must implement abstract class `com.ppm.integration.agilesdk.IntegrationConnector`, which defines the entry point of the PPM Agile SDK Connectors.
 
-Let's looks at some of the key methods of [`IntegrationConnector`](https://htmlpreview.github.io/?https://github.com/HPSoftware/ppm-agileSDK-home/master/docs/com/ppm/integration/agilesdk/IntegrationConnector.html)
+Let's looks at some of the key methods of [`IntegrationConnector`](https://htmlpreview.github.io/?https://github.com/MicroFocus/ppm-agileSDK-home/master/docs/com/ppm/integration/agilesdk/IntegrationConnector.html)
 
 - `getExternalApplicationName()` &amp; `getExternalApplicationVersionIndication()`
 The two methods define the name and (indicative) version of the external application that this connector can connect to. The name followed by the version number will identify the connector in the PPM integration configuration page.
@@ -14,7 +14,7 @@ This method defines the icon image of the external application. The return strin
 This method represents the version of your connector. It is not related with the version of the external application or the version of PPM. This number is also displayed on the PPM integrations configuration page.
 
 - `getDriverConfigurationFields()`
-This method defines the user-input fields for creating or updating integration instances. In the sample connector described below, some we do include some UI Widgets for demo purpose, even if they are not really used by the work plan or timesheet connectors (see the [UI Widgets section](https://github.com/HPSoftware/ppm-agileSDK-home/wiki/Connector_UI_Widgets) for more info).
+This method defines the user-input fields for creating or updating integration instances. In the sample connector described below, some we do include some UI Widgets for demo purpose, even if they are not really used by the work plan or timesheet connectors (see the [UI Widgets section](https://github.com/MicroFocus/ppm-agileSDK-home/wiki/Connector_UI_Widgets) for more info).
 
 - `getAgileProjects()`
 These "Agile Projects" will be used for Agile Data integration &amp; Portfolio Epics integration. They will be selectable in the "Advanced" tab of Integration Configuration page.
@@ -107,8 +107,8 @@ public class SampleIntegrationConnector extends IntegrationConnector {
 All the fields&#39; values may be shown on a page, as shown in the following picture (in page of [web-root\integrationcenter\index.jsp on tab of Hybrid Project]).
 
 _Figure 3 - Sample integration configuration page with the methods function_
-![Sample integration configuration page](https://github.com/HPSoftware/ppm-agileSDK-home/wiki/pictures/figure_8_sample_integration_configuration_page.png)
+![Sample integration configuration page](https://github.com/MicroFocus/ppm-agileSDK-home/wiki/pictures/figure_8_sample_integration_configuration_page.png)
 
 **NOTE:** _It is easier to create a new connector based on the source code of the Sample connector._
 
-[\[_Next: Work Plan Integration_\]](https://github.com/HPSoftware/ppm-agileSDK-home/wiki/Sample_Work_Plan)
+[\[_Next: Work Plan Integration_\]](https://github.com/MicroFocus/ppm-agileSDK-home/wiki/Sample_Work_Plan)

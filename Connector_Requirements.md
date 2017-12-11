@@ -7,4 +7,4 @@
   * Java Interfaces and UI widgets definition: `{PPM_HOME}\server\{server name}\deploy\WEB-INF\lib\ppm-integration-spi.jar`
   * Java model classes definition: `{PPM_HOME}\server\{server name}\deploy\WEB-INF\lib\ppm-model.jar`
 
-[\[_Next: Main Classes_\]](https://github.com/HPSoftware/ppm-agileSDK-home/wiki/Connector_Main_Classes)
+[\[_Next: Main Classes_\]](https://github.com/MicroFocus/ppm-agileSDK-home/wiki/Connector_Main_Classes)

@@ -4,10 +4,10 @@
 
 Abstract class `com.ppm.integration.agilesdk.tm.TimeSheetIntegration` provides extension on  **PPM time sheet** , which can get time sheet line data (hours spent each day on work items) from external applications.
 
-Let's look at the key methods of class [`TimeSheetIntegration`](https://htmlpreview.github.io/?https://github.com/HPSoftware/ppm-agileSDK-home/master/docs/com/ppm/integration/agilesdk/tm/TimeSheetIntegration.html)
+Let's look at the key methods of class [`TimeSheetIntegration`](https://htmlpreview.github.io/?https://github.com/MicroFocus/ppm-agileSDK-home/master/docs/com/ppm/integration/agilesdk/tm/TimeSheetIntegration.html)
 
 -  `getMappingConfigurationFields()`
-It is a method that defines the user-input fields for task mapping page. (See the [UI Widgets section](https://github.com/HPSoftware/ppm-agileSDK-home/wiki/Connector_UI_Widgets)).
+It is a method that defines the user-input fields for task mapping page. (See the [UI Widgets section](https://github.com/MicroFocus/ppm-agileSDK-home/wiki/Connector_UI_Widgets)).
 
 -  `getExternalWorkItems()`
 It is a callback method invoked when retrieving external items for PPM timesheet.
@@ -132,7 +132,7 @@ public class SampleTimeSheetIntegration extends TimeSheetIntegration {
 ```
 
 _Figure 7 - Sample code (`getExternalWorkItemsByTasks()`) is called in this Timesheet page_
-![Sample code to retrieve external work items in timesheets](https://github.com/HPSoftware/ppm-agileSDK-home/wiki/pictures/figure_12_getExternalWorkItems_called_timesheet_page.png)
+![Sample code to retrieve external work items in timesheets](https://github.com/MicroFocus/ppm-agileSDK-home/wiki/pictures/figure_12_getExternalWorkItems_called_timesheet_page.png)
 
 
 ### Data model classes
@@ -143,9 +143,9 @@ _Table 2 - Data model classes for Timesheet integration_
 
 | Data model class | Description |
 | --- | --- |
-| [`ExternalWorkItem`](https://htmlpreview.github.io/?https://github.com/HPSoftware/ppm-agileSDK-home/master/docs/com/ppm/integration/agilesdk/tm/ExternalWorkItem.html) | This class represents one timesheet line information. |
-| [`ExternalWorkItemEffortBreakdown`](https://htmlpreview.github.io/?https://github.com/HPSoftware/ppm-agileSDK-home/master/docs/com/ppm/integration/agilesdk/tm/ExternalWorkItemEffortBreakdown.html) | This class represents the daily effort (in hours) for one timesheet line.<br> It is returned by the method `#getEffortBreakDown()` of [`ExternalWorkItem`](https://htmlpreview.github.io/?https://github.com/HPSoftware/ppm-agileSDK-home/master/docs/com/ppm/integration/agilesdk/tm/ExternalWorkItem.html). |
+| [`ExternalWorkItem`](https://htmlpreview.github.io/?https://github.com/MicroFocus/ppm-agileSDK-home/master/docs/com/ppm/integration/agilesdk/tm/ExternalWorkItem.html) | This class represents one timesheet line information. |
+| [`ExternalWorkItemEffortBreakdown`](https://htmlpreview.github.io/?https://github.com/MicroFocus/ppm-agileSDK-home/master/docs/com/ppm/integration/agilesdk/tm/ExternalWorkItemEffortBreakdown.html) | This class represents the daily effort (in hours) for one timesheet line.<br> It is returned by the method `#getEffortBreakDown()` of [`ExternalWorkItem`](https://htmlpreview.github.io/?https://github.com/MicroFocus/ppm-agileSDK-home/master/docs/com/ppm/integration/agilesdk/tm/ExternalWorkItem.html). |
 
-The full javadoc of class `ExternalWorkItemEffortBreakdown` is provided [here](https://htmlpreview.github.io/?https://github.com/HPSoftware/ppm-agileSDK-home/master/docs/com/ppm/integration/agilesdk/tm/ExternalWorkItemEffortBreakdown.html), but basically all you have to do in method `#getEffortBreakDown()` is instantiate a new `ExternalWorkItemEffortBreakdown` instance and fill it with daily hour info by calling `#addEffort(java.util.Date day, double effort)` or `#addEffort(java.lang.String date, double effort)` (this method takes date in format "YYYY-MM-DD").
+The full javadoc of class `ExternalWorkItemEffortBreakdown` is provided [here](https://htmlpreview.github.io/?https://github.com/MicroFocus/ppm-agileSDK-home/master/docs/com/ppm/integration/agilesdk/tm/ExternalWorkItemEffortBreakdown.html), but basically all you have to do in method `#getEffortBreakDown()` is instantiate a new `ExternalWorkItemEffortBreakdown` instance and fill it with daily hour info by calling `#addEffort(java.util.Date day, double effort)` or `#addEffort(java.lang.String date, double effort)` (this method takes date in format "YYYY-MM-DD").
 
-[\[_Next: Agile Data Integration_\]](https://github.com/HPSoftware/ppm-agileSDK-home/wiki/Sample_Agile_Data)
+[\[_Next: Agile Data Integration_\]](https://github.com/MicroFocus/ppm-agileSDK-home/wiki/Sample_Agile_Data)
