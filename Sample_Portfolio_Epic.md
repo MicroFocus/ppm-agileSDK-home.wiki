@@ -16,4 +16,4 @@ There are 3 abstract methods to override in this class:
 
 - `getEpicURI(String epicId, String agileProjectValue)`: This method should return the URI path that should be added at the end of the BASE_URL defined in the IntegrationConnector configuration parameters. You should NOT include the BASE_URL in the returned value. This will only work properly if the "BASE_URL" parameter is defined and uses this parameter name.
 
-[\[_Next: KPI Import Integration_\]](https://github.com/MicroFocus/ppm-agileSDK-home/wiki/Sample_KPI_Import)
+[\[_Next: Request Integration_\]](https://github.com/MicroFocus/ppm-agileSDK-home/wiki/Sample_Request)

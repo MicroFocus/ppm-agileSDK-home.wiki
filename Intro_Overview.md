@@ -23,11 +23,13 @@ This allows Project Managers to get visibility into the execution of their agile
 
 Data synchronization from the agile tool can be scheduled at fixed intervals using the PPM "_External Work Plan Sync Service_" background service, or triggered manually by clicking on the agile tool icon in the PPM work plan (only available in the work plan _Quick View_).
 
+
 ### Timesheet integration
 
 You can import daily effort from Agile tool to PPM timesheets. This will save users' time by avoiding double-entry, and increase the timesheets adoption and data quality. 
 
 We still expect users to edit the time once imported into the PPM timesheets for ensuring compliance policies, so there is no way to automate synchronization of timesheet information from agile tools. This is a manual sync that has to be triggered from the timesheet entry page.
+
 
 ### Portfolio Epics
 
@@ -35,11 +37,20 @@ Since PPM 9.42, Portfolio Managers can create Portfolio Epics directly in the PP
 
 It's possible to push one single PPM Portfolio Epic to multiple Agile Projects or even multiple agile tools. PPM will then sync the progress of the Epic from each of those places and aggregate it into a single Epic progress value.
 
+
 ### Agile Data Synchronization
 
 Since PPM 9.42, we've introduced some new tables in the PPM database Schema, prefixed with AGILE_DATA_%. It is possible to use an Agile SDK connector to insert information from the agile tools into these PPM tables, and later use PPM Dashboard reporting to create portlets displaying agile information directly into PPM.
 
 As of now the data structure of these tables is closely aligned with the ALM Octane Agile structure, and may not be a perfect match for every agile tool's data. For this reason, the built-in agile portlets and dashboard datasources leveraging these tables are only guaranteed to work with data coming from ALM Octane. For other Agile tools (such as JIRA), you may need to create your own datasources and portlets depending on your agile reporting needs.
+
+
+### Request Integration
+
+This feature was introduced in PPM 9.50 and allows to synchronize a PPM Request with an Agile entity (Story, Epic, Feature). You can decide to push the PPM Request to the Agile Entity at any point in your request workflow, and fields can be bi-directionally synched between PPM and the Agile tool.
+
+For now, only fields of type 'Text' and 'User(s)' can be synchronized. 
+
 
 ### KPI Values Import
 

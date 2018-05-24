@@ -2,7 +2,7 @@
 
 If you need to add connector instances or create work plan task mapping to your PPM environment in an automated way (for example when a new release is created in an agile tool), you should use the following REST APIs.
 
-These APIs are documented since PPM 9.42 in the "Integrations" section of the **PPM Interactive REST API Help** available through the **Help** menu or directly at `<BASE_URL>/itg/web/swagger/index.jsp`_
+These APIs are documented since PPM 9.42 in the "_Integrations_" section of the **PPM Interactive REST API Help** available through the **Help** menu or directly at _`<BASE_URL>/itg/web/swagger/index.jsp`_ 
 
 ### Connector
 

@@ -48,6 +48,22 @@ public class SampleTimeSheetIntegration extends TimeSheetIntegration {
         items.add(new SampleExternalWorkItem("other",15,"TimeSheet error",startDate,finishDate));
         return items;
     }
+	
+	@Override
+    public List<String> getBestTasksMatches(Map<String, LinkedTaskAgileEntityInfo> candidateTasksInfo, TimeSheetLineAgileEntityInfo timesheetLineAgileEntityInfo) {
+
+        List<String> matchingTaskIds = new ArrayList<>();
+
+        // We'll only return the tasks that are mapped to release 1, in no particular order.
+        for (Map.Entry<String, LinkedTaskAgileEntityInfo> entry : candidateTasksInfo.entrySet()) {
+            LinkedTaskAgileEntityInfo info = entry.getValue();
+            if (info != null && "releaseSample 1".equalsIgnoreCase(info.getReleaseId())) {
+                matchingTaskIds.add(entry.getKey());
+            }
+        }
+
+        return matchingTaskIds;
+    }
 
 
     private class SampleExternalWorkItem extends ExternalWorkItem {
@@ -101,6 +117,19 @@ public class SampleTimeSheetIntegration extends TimeSheetIntegration {
 
             return effortBreakDown;
         }
+		
+		@Override
+        public TimeSheetLineAgileEntityInfo getLineAgileEntityInfo() {
+            // All timesheet lines will be mapped to the same artificial project.
+            TimeSheetLineAgileEntityInfo info = new TimeSheetLineAgileEntityInfo("sap1");
+            info.setReleaseId("release1");
+            info.setTeamId("team1");
+            info.setSprintId("sprint1");
+            info.setEpicId("epic1");
+            info.setFeatureId("feature1");
+            info.setBacklogItemId("bi1");
+            return info;
+        }
 
         @Override
         public String getErrorMessage() {
@@ -147,5 +176,8 @@ _Table 2 - Data model classes for Timesheet integration_
 | [`ExternalWorkItemEffortBreakdown`](https://htmlpreview.github.io/?https://github.com/MicroFocus/ppm-agileSDK-home/master/docs/com/ppm/integration/agilesdk/tm/ExternalWorkItemEffortBreakdown.html) | This class represents the daily effort (in hours) for one timesheet line.<br> It is returned by the method `#getEffortBreakDown()` of [`ExternalWorkItem`](https://htmlpreview.github.io/?https://github.com/MicroFocus/ppm-agileSDK-home/master/docs/com/ppm/integration/agilesdk/tm/ExternalWorkItem.html). |
 
 The full javadoc of class `ExternalWorkItemEffortBreakdown` is provided [here](https://htmlpreview.github.io/?https://github.com/MicroFocus/ppm-agileSDK-home/master/docs/com/ppm/integration/agilesdk/tm/ExternalWorkItemEffortBreakdown.html), but basically all you have to do in method `#getEffortBreakDown()` is instantiate a new `ExternalWorkItemEffortBreakdown` instance and fill it with daily hour info by calling `#addEffort(java.util.Date day, double effort)` or `#addEffort(java.lang.String date, double effort)` (this method takes date in format "YYYY-MM-DD").
+
+If you want to be able to enable the auto-matching of imported timesheet lines with PPM projects &amp; tasks (introduced in PPM 9.50), you need to implement the method `ExternalWorkItem#getLineAgileEntityInfo()` to return information on the agile entity that this timesheet line is related to, and you can override the method `#getBestTasksMatches()` if you want to change the default auto-matching logic.
+Don't forget to enable Server Parameter AUTO_RELATE_TS_EXTERNAL_DATA if you want to auto-match imported timesheet lines with PPM projects and tasks.
 
 [\[_Next: Agile Data Integration_\]](https://github.com/MicroFocus/ppm-agileSDK-home/wiki/Sample_Agile_Data)

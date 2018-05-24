@@ -17,7 +17,7 @@ This method represents the version of your connector. It is not related with the
 This method defines the user-input fields for creating or updating integration instances. In the sample connector described below, some we do include some UI Widgets for demo purpose, even if they are not really used by the work plan or timesheet connectors (see the [UI Widgets section](https://github.com/MicroFocus/ppm-agileSDK-home/wiki/Connector_UI_Widgets) for more info).
 
 - `getAgileProjects()`
-These "Agile Projects" will be used for Agile Data integration &amp; Portfolio Epics integration. They will be selectable in the "Advanced" tab of Integration Configuration page.
+These "Agile Projects" will be used for Agile Data integration, Request integration &amp; Portfolio Epics integration. They will be selectable in the "Advanced" tab of Integration Configuration page.
 
 - `getIntegrations()`
 This method (deprecated in 9.42) defines the implementations of integration points only for Timesheet and Work Plan Integrations and returns one class by integration use case.
