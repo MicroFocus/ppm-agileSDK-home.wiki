@@ -1,11 +1,10 @@
 ## Welcome to the PPM Agile SDK Home wiki!
 
-To view the functionalities provided by the PPM Agile SDK, check below video for the demo. The demo is build on the Octane connector.
-https://marketplace.microfocus.com/appdelivery/content/ppm-octane-integration 
+To view the functionalities provided by the PPM Agile SDK, check this [video](https://marketplace.microfocus.com/appdelivery/content/ppm-octane-integration). The demo is build on the ALM Octane connector.
 
 To learn how to build your own connector, check the [Agile SDK Connector Developer Guide](https://github.com/MicroFocus/ppm-agileSDK-home/wiki/Intro_Overview) on the wiki.
 
-If you're looking for technical documentation, check out the [Javadoc](http://htmlpreview.github.io/?https://github.com/MicroFocus/ppm-agileSDK-home/blob/master/docs/index.html)
+If you're looking for technical documentation, check out the [Javadoc](http://htmlpreview.github.io/?https://github.com/MicroFocus/ppm-agileSDK-home/blob/master/docs/index.html).
 
 
 To check the source code of PPM built-in Agile SDK connectors or download the latest release, follow these links:

@@ -30,6 +30,8 @@ You can import daily effort from Agile tool to PPM timesheets. This will save us
 
 We still expect users to edit the time once imported into the PPM timesheets for ensuring compliance policies, so there is no way to automate synchronization of timesheet information from agile tools. This is a manual sync that has to be triggered from the timesheet entry page.
 
+Since PPM 9.50, it is possible to relate any imported timesheet line with a PPM Project or Task. This "matching" can be automated if there's no ambiguity as to which PPM Project or Task the imported timesheet line relates to. You can also merge the effort from multiple imported timesheet lines into a single PPM Work Item line. 
+
 
 ### Portfolio Epics
 

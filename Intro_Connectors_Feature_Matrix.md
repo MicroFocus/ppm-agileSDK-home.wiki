@@ -5,7 +5,7 @@ Below table lists the connectors and the Agile SDK features they are currently i
 
  Integration name  | Workplan Integration | Timesheet Integration | Agile Data | Portfolio Epics | Request Integration | KPI Import
  ----------------- | -------------------- | --------------------- | ---------- | --------------- | ------------------- | ----------
- _Since PPM Version_ | 9.41 | 9.41 | 9.41 | 9.42 | 9.50 |  9.42
+ _Since PPM Version_ | 9.41 | 9.41 (Improved in 9.50) | 9.41 | 9.42 | 9.50 |  9.42
  [ALM Octane](https://github.com/MicroFocus/ppm-octane-connector) | ✔ | ✔ | ✔ | ✔ | ✔ | ✘
  [Altlassian Jira](https://github.com/MicroFocus/ppm-jira-connector) | ✔ | ✔ | ✔ (Since 9.42) | ✔ | ✔ | ✘
  [HPE Agile Manager](https://github.com/MicroFocus/ppm-agm-connector) | ✔ | ✔ | ✘ | ✘ | ✘ | ✘
