@@ -5,7 +5,7 @@ If you want to integrate a PPM Request Type with an Agile Entity, there's some c
 - The request header type must include the "_Agile Integration Info_" field group
 - The request type workflow must include a worfklow execution step with the special command `ksc_create_agile_requirement '[REQ.REQUEST_ID]'`
 - Admin must have added at least one field mapping to an Agile Connector for this Request Type (in the "Request Mapping" tab of the connector Configuration page).
-- When user submits the request, they must select the desired connector, agile project & entity type in the "Agile Integration Info" field group.
+- When users submit requests of the request type, they must select the desired connector, agile project & entity type in the "Agile Integration Info" field group.
 
 ### RequestIntegration
 
@@ -13,7 +13,7 @@ There are 6 abstract methods to implement in this class:
 
 - 2 Methods to retrieve metadata on the Entities & Fields available to map in the Agile tool. These methods are only invoked when the admin does the Mapping configuration on the Connector Configuration screen (in tab "Request Mapping"):
   - `getAgileEntitiesInfo(...)`: Returns the name and ID of the Entities types that can be synched. The list can depend on the Agile Project passed in parameter.
-  - `getAgileEntityFieldsInfo(...)`: Returns all the fields of the agile entity that can be mapped to PPM fields. Note that the type is just an arbitrary string that gets showd to the admin in the mapping screen to help them understand the nature of the field. We do not do any type enforcement on it, it's the responsibilty of the connector to properly handle it in future entity sync operations.
+  - `getAgileEntityFieldsInfo(...)`: Returns all the fields of the agile entity that can be mapped to PPM fields. Note that the type is just an arbitrary string that gets shown to the admin in the mapping screen to help them understand the nature of the field. We do not do any type of enforcement on it, it's the responsibilty of the connector to properly handle it in future entity sync operations.
 - 4 Methods that are used during the Request Sync operations to retrieve/create/update the Agile entity:
   - `createEntity(...)`
   - `updateEntity(...)`
