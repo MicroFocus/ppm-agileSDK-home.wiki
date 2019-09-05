@@ -11,9 +11,11 @@ If you want to integrate a PPM Request Type with an Agile Entity, there's some c
 
 There are 6 abstract methods to implement in this class:
 
-- 2 Methods to retrieve metadata on the Entities & Fields available to map in the Agile tool. These methods are only invoked when the admin does the Mapping configuration on the Connector Configuration screen (in tab "Request Mapping"):
+- 3 Methods to retrieve metadata on the Entities & Fields available to map in the Agile tool. These methods are only invoked when the admin does the Mapping configuration on the Connector Configuration screen (in tab "Request Mapping"):
   - `getAgileEntitiesInfo(...)`: Returns the name and ID of the Entities types that can be synched. The list can depend on the Agile Project passed in parameter.
-  - `getAgileEntityFieldsInfo(...)`: Returns all the fields of the agile entity that can be mapped to PPM fields. Note that the type is just an arbitrary string that gets shown to the admin in the mapping screen to help them understand the nature of the field. We do not do any type of enforcement on it, it's the responsibilty of the connector to properly handle it in future entity sync operations.
+  - `getAgileEntityFieldsInfo(...)`: Returns all the fields of the agile entity that can be mapped to PPM fields. Note that the type is just an arbitrary string that gets shown to the admin in the mapping screen to help them understand the nature of the field. We do not do any type of enforcement on it, it's the responsibilty of the connector to properly handle it in future entity sync operations. If the field is a dropDown/ACL list field, keep the attribute <listType> of this field true. If both of Agile tool and PPM field are dropDown/ACL list field, getAgileEntityFieldsValueList(...) is invoked to get detail fields meta data to setup mapping relationship between PPM field value and Agile field value.
+  - `getAgileEntityFieldsValueList(...)`: Returns all the detail fields meta data which belongs to the specific agile entity field. The attribute <listType> for this field must be true. 
+
 - 4 Methods that are used during the Request Sync operations to retrieve/create/update the Agile entity:
   - `createEntity(...)`
   - `updateEntity(...)`
