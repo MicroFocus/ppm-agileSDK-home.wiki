@@ -11,6 +11,7 @@ Below table lists the connectors and the Agile SDK features they are currently i
  [HPE Agile Manager](https://github.com/MicroFocus/ppm-agm-connector) | ✔ | ✔ | ✘ | ✘ | ✘ | ✘
  [CA Agile Central (Rally)](https://github.com/MicroFocus/ppm-rally-connector) | ✔ | ✔ | ✘ | ✘ | ✘ | ✘
  [VersionOne](https://github.com/MicroFocus/ppm-versionone-connector) | ✔ | ✔ | ✘ | ✘ | ✘ | ✘
+ [Notion](https://github.com/MicroFocus/ppm-notion-connector) | ✔ | ✘ | ✘ | ✘ | ✘ | ✘
 
 
 [\[_Next: Getting Started_\]](https://github.com/MicroFocus/ppm-agileSDK-home/wiki/Intro_Getting_Started)
