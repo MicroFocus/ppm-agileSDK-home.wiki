@@ -7,7 +7,7 @@ Below table lists the connectors and the Agile SDK features they are currently i
  ----------------- | -------------------- | --------------------- | ---------- | --------------- | ------------------- | ----------
  _Since PPM Version_ | 9.41 | 9.41 (Improved in 9.50) | 9.41 | 9.42 | 9.50 |  9.42
  [ALM Octane](https://github.com/MicroFocus/ppm-octane-connector) | ✔ | ✔ | ✔ | ✔ | ✔ | ✘
- [Altlassian Jira](https://github.com/MicroFocus/ppm-jira-connector) | ✔ | ✔ | ✔ (Since 9.42) | ✔ | ✔ | ✘
+ [Jira Server](https://github.com/MicroFocus/ppm-jira-connector) and [Jira Cloud](https://github.com/MicroFocus/ppm-jira-cloud-connector) | ✔ | ✔ | ✔ (Since 9.42) | ✔ | ✔ | ✘
  [HPE Agile Manager](https://github.com/MicroFocus/ppm-agm-connector) | ✔ | ✔ | ✘ | ✘ | ✘ | ✘
  [CA Agile Central (Rally)](https://github.com/MicroFocus/ppm-rally-connector) | ✔ | ✔ | ✘ | ✘ | ✘ | ✘
  [VersionOne](https://github.com/MicroFocus/ppm-versionone-connector) | ✔ | ✔ | ✘ | ✘ | ✘ | ✘
