@@ -60,9 +60,5 @@ KPI management has been introduced in PPM 9.42. The value of these KPIs can be e
 
 It's important to note that a connector can only insert values into existing KPIs, it cannot create KPIs by itself.
 
-### User Integration
-
-This feature was introduced in PPM 10.0.2. You can configure the mapping of roles of users in Agile with security group/product licenses in PPM in table "ppm_int_agile_user_sync", thus users with specific roles in Agile will be imported with PPM security groups or product licenses.
-
 [\[_Next: Connectors Feature Matrix_\]](https://github.com/MicroFocus/ppm-agileSDK-home/wiki/Intro_Connectors_Feature_Matrix)
 
