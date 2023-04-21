@@ -14,7 +14,7 @@ Below table lists the connectors and the Agile SDK features they are currently i
  [Notion](https://github.com/MicroFocus/ppm-notion-connector) | ✔ | ✘ | ✘ | ✘ | ✘ | ✘
  [Smartsheet](https://github.com/MicroFocus/ppm-smartsheet-connector) | ✔ | ✘ | ✘ | ✘ | ✘ | ✘
  [ServiceNow](https://github.com/MicroFocus/ppm-snow-connector) | ✘ | ✘ | ✘ | ✘ | ✔ (10.0.3+) | ✘
-
+ [Azure DevOps](https://github.com/MicroFocus/ppm-azure-devops-connector) | ✔ | ✘ | ✘ | ✘ | ✔ (10.0.3+) | ✘
 
 [\[_Next: Getting Started_\]](https://github.com/MicroFocus/ppm-agileSDK-home/wiki/Intro_Getting_Started)
 
